@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<Root>
+
+    <!-- 所有概率类比率为1000 -->
+    <Affix type="1" name="生命" shortname="生命" showclient="1" singlemin="0" singlemax="0" totalmax="0"  />
+    <Affix type="2" name="魔法" shortname="魔法" showclient="0" singlemin="0" singlemax="0" totalmax="0"  />
+    <Affix type="3" name="物理攻击" shortname="物攻" showclient="1" singlemin="0" singlemax="0" totalmax="0"  />
+    <Affix type="4" name="魔法攻击" shortname="魔攻" showclient="0" singlemin="0" singlemax="0" totalmax="0"  />
+    <Affix type="5" name="物理防御" shortname="物防" showclient="1" singlemin="0" singlemax="0" totalmax="0"  />
+    <Affix type="6" name="魔法防御" shortname="魔防" showclient="0" singlemin="0" singlemax="0" totalmax="0"  />
+
+    <!-- 数值/1000为真实数据 总数值<1000则不进行对应操作 -->
+    <Affix type="7" name="扫描范围" shortname="视野" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="8" name="攻击范围" shortname="攻距" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="9" name="攻击速度" shortname="攻速" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="10" name="技能速度" shortname="魔速" showclient="0" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="11" name="移动速度" shortname="移速" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+
+    <!-- 数值/1000为真实倍率 -->
+    <Affix type="12" name="生命倍率" shortname="生命倍率" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="13" name="魔法倍率" shortname="魔法倍率" showclient="0" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="14" name="物攻倍率" shortname="物攻倍率" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="15" name="魔攻倍率" shortname="魔攻倍率" showclient="0" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="16" name="物防倍率" shortname="物防倍率" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="17" name="魔防倍率" shortname="魔防倍率" showclient="0" singlemin="1" singlemax="300" totalmax="0"  />
+
+    <!-- 数值/1000为暴击概率，溢出数值按千分比转化为伤害倍率加成 -->
+    <Affix type="18" name="物理暴击" shortname="物暴" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="19" name="魔法暴击" shortname="法暴" showclient="0" singlemin="1" singlemax="300" totalmax="0"  />
+
+    <!-- 闪避-命中则为具体闪避值 -->
+    <Affix type="20" name="攻击命中" shortname="命中" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+    <Affix type="21" name="攻击闪避" shortname="闪避" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+
+    <!-- 数值/1000为具体穿透率 -->
+    <Affix type="22" name="物理穿透" shortname="物穿" showclient="1" singlemin="1" singlemax="100" totalmax="500"  />
+    <Affix type="23" name="魔法穿透" shortname="魔穿" showclient="0" singlemin="1" singlemax="100" totalmax="500"  />
+
+    <!-- 数值/1000为具体伤害吸收率 -->
+    <Affix type="24" name="物伤吸收" shortname="物伤吸收" showclient="1" singlemin="1" singlemax="100" totalmax="500"  />
+    <Affix type="25" name="魔伤吸收" shortname="魔伤吸收" showclient="0" singlemin="1" singlemax="100" totalmax="500"  />
+
+    <!-- 数值/1000为具体伤害吸血率 -->
+    <Affix type="26" name="物理吸血" shortname="物理吸血" showclient="1" singlemin="1" singlemax="100" totalmax="600"  />
+    <Affix type="27" name="魔法吸血" shortname="魔法吸血" showclient="0" singlemin="1" singlemax="100" totalmax="600"  />
+
+    <!-- 数值/1000为爆率倍率 -->
+    <Affix type="31" name="爆率数值" shortname="幸运" showclient="1" singlemin="1" singlemax="300" totalmax="0"  />
+
+    <!-- 数值/1000为鞭尸概率 ex0鞭尸概率 ex1基础次数 ex2溢出转次数 -->
+    <Affix type="32" name="鞭尸数值" shortname="鞭尸" showclient="1" singlemin="1" singlemax="300" totalmax="0" ex="500|1|1000|"  />
+
+    <!-- 数值/1000为秒杀概率 ex0秒杀概率 ex1基础血量百分比 ex2溢出转血量百分比 -->
+    <Affix type="33" name="秒杀数值" shortname="秒杀" showclient="1" singlemin="1" singlemax="400" totalmax="0" ex="50|1|1000|"  />
+
+    <!-- ex0回血冷却时间 ex1基础血量百分比 ex2溢出转血量百分比 -->
+    <Affix type="34" name="回血数值" shortname="治疗" showclient="1" singlemin="1" singlemax="3000" totalmax="0" ex="60000|1|1000|"  />
+
+    <!-- 物品出现极品的概率，具体以极品系统为准 -->
+    <Affix type="35" name="极品数值" shortname="极品" showclient="1" singlemin="1" singlemax="3000" totalmax="0"  />
+</Root>

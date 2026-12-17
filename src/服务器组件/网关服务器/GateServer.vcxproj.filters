@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="窗口资源">
+      <UniqueIdentifier>{87fc9728-d9d3-4f0f-8a93-50b5b9415f4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="其他文件">
+      <UniqueIdentifier>{5fc4e2a1-6d96-4108-bad1-676b43e22429}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="框架接口">
+      <UniqueIdentifier>{a27f6ea2-8ac6-4c74-8e79-4130512f683a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="框架接口\定时器接口">
+      <UniqueIdentifier>{e116589c-d260-47bd-9a20-b5e004092582}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="框架接口\网络接口">
+      <UniqueIdentifier>{a2523a41-6130-4f10-bcf1-99f6a007f570}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="框架接口\数据库接口">
+      <UniqueIdentifier>{7c433924-deb8-4138-90e5-2c8d7ee6faa4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="框架接口\自定义命令接口">
+      <UniqueIdentifier>{8e7366c8-d7d5-4f4b-b49d-ded67c40af50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="框架接口\启动配置">
+      <UniqueIdentifier>{156a5e0a-275d-4d0e-8997-f22e83d60bed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块">
+      <UniqueIdentifier>{ff604e00-f7f2-4503-a834-27faabb8f7e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="窗口资源\菜单">
+      <UniqueIdentifier>{d07c6d50-e1ee-4889-91d1-03ddd5e00098}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="窗口资源\窗口">
+      <UniqueIdentifier>{3b1338b8-48b8-44a4-a9e5-fc41f41bb13b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="窗口资源\Tabs">
+      <UniqueIdentifier>{635b3c6e-7ce8-4e91-a0d6-b47479ee05fc}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Resource.h">
+      <Filter>窗口资源</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>其他文件</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameService.h">
+      <Filter>框架接口</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameTimerPacket.h">
+      <Filter>框架接口\定时器接口</Filter>
+    </ClInclude>
+    <ClInclude Include="ServerFrameDlg.h">
+      <Filter>窗口资源</Filter>
+    </ClInclude>
+    <ClInclude Include="ServerFrame.h">
+      <Filter>窗口资源</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameCommandPacket.h">
+      <Filter>框架接口\自定义命令接口</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuManager.h">
+      <Filter>窗口资源\菜单</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuCallbacks.h">
+      <Filter>窗口资源\菜单</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseOptionDlg.h">
+      <Filter>窗口资源\窗口</Filter>
+    </ClInclude>
+    <ClInclude Include="SafeOptionDlg.h">
+      <Filter>窗口资源\窗口</Filter>
+    </ClInclude>
+    <ClInclude Include="InfoTabs.h">
+      <Filter>窗口资源\Tabs</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameDBPacket.h">
+      <Filter>框架接口\数据库接口</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>其他文件</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameCommand.cpp">
+      <Filter>框架接口\自定义命令接口</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameTimer.cpp">
+      <Filter>框架接口\定时器接口</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameDBRequest.cpp">
+      <Filter>框架接口\数据库接口</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameNetwork.cpp">
+      <Filter>框架接口\网络接口</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameDBResponse.cpp">
+      <Filter>框架接口\数据库接口</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameService.cpp">
+      <Filter>框架接口</Filter>
+    </ClCompile>
+    <ClCompile Include="StartParameter.cpp">
+      <Filter>框架接口\启动配置</Filter>
+    </ClCompile>
+    <ClCompile Include="ServerFrame.cpp">
+      <Filter>窗口资源</Filter>
+    </ClCompile>
+    <ClCompile Include="ServerFrameDlg.cpp">
+      <Filter>窗口资源</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuManager.cpp">
+      <Filter>窗口资源\菜单</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuCallbacks.cpp">
+      <Filter>窗口资源\菜单</Filter>
+    </ClCompile>
+    <ClCompile Include="BaseOptionDlg.cpp">
+      <Filter>窗口资源\窗口</Filter>
+    </ClCompile>
+    <ClCompile Include="SafeOptionDlg.cpp">
+      <Filter>窗口资源\窗口</Filter>
+    </ClCompile>
+    <ClCompile Include="InfoTabs.cpp">
+      <Filter>窗口资源\Tabs</Filter>
+    </ClCompile>
+    <ClCompile Include="GameServerLogic.cpp">
+      <Filter>功能模块</Filter>
+    </ClCompile>
+    <ClCompile Include="LoginServerLogic.cpp">
+      <Filter>功能模块</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\ServerFrame.ico">
+      <Filter>窗口资源</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ServerFrame.rc">
+      <Filter>窗口资源</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\ServerFrame.rc2">
+      <Filter>窗口资源</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="其他文件">
+      <UniqueIdentifier>{e299107f-6946-49d5-bec0-4522d9d91421}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="功能模块\异常">
+      <UniqueIdentifier>{671d84ad-8713-4e04-a315-927cf14dd479}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\执行器">
+      <UniqueIdentifier>{14478605-5eda-4ef0-8f1f-e28daa179d10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\基础定义">
+      <UniqueIdentifier>{afc819e6-252a-44e9-b76a-3a7a5ba2dfe6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块">
+      <UniqueIdentifier>{386366d0-32cf-4ab5-af5f-75be5cd9757e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\编译模块">
+      <UniqueIdentifier>{713d8c4c-27ae-4365-8d57-5d7886786164}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器">
+      <UniqueIdentifier>{915cbcc8-7175-4bd0-a1d0-72dd2c99f6b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则">
+      <UniqueIdentifier>{854a2ef9-a135-44fd-a10b-52a46c44994a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则\组件">
+      <UniqueIdentifier>{681ef3ee-b917-492a-ad05-71ca24ded48b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则\函数">
+      <UniqueIdentifier>{ff1b8fb5-c356-42d6-b624-225ba21ea083}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则\变量">
+      <UniqueIdentifier>{19cf54f0-fee3-4fec-ba74-7d75da542bdf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则\条件">
+      <UniqueIdentifier>{45159481-d981-42f3-a526-c306be46ae64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则\单目运算">
+      <UniqueIdentifier>{d2183c39-99d4-494f-a497-1ebccf996941}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则\双目运算">
+      <UniqueIdentifier>{23655684-d71e-4c66-bce2-050f8558c1ec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则\三目运算">
+      <UniqueIdentifier>{d5bb37a3-123e-4d5b-b900-f5aec588393f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器\语法规则\循环">
+      <UniqueIdentifier>{3bb4e13f-f35d-4cfc-ae1f-8b51ea90616d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\词法分析器">
+      <UniqueIdentifier>{9da55008-1a7e-4a70-9e75-f94955140d70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法树">
+      <UniqueIdentifier>{753b6850-c212-4ef7-8948-9df73f3b1ed5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\临时缓存">
+      <UniqueIdentifier>{6cae67c3-595e-4c90-8efa-3526b43de6d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\内存池">
+      <UniqueIdentifier>{d31173df-222c-4f7a-bc3f-6f73d3630fe4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>其他文件</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryPool.h">
+      <Filter>功能模块</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>其他文件</Filter>
+    </ClCompile>
+    <ClCompile Include="MemoryPool.cpp" />
+  </ItemGroup>
+</Project>

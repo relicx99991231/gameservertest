@@ -1,0 +1,179 @@
+﻿{
+  "备注": {
+    "id": "地图Id",
+    "resid": "地图资源Id",
+    "endlessresid": "无尽地图资源Id",
+    "name": "地图名",
+    "crossbits": "穿怪1 穿NPC2 穿人4 只有安全区可穿16",
+    "issafemap": "是否安全地图",
+    "endlessmap": "是否无尽地图",
+    "broadcastroles": "是否广播其他角色",
+    "scenegroup": "场景分组",
+    "SafeAreas": "数组 ltx lty rbx rby 4个坐标",
+    "StartPoints": "数组 x y r"
+  },
+  "地图资源列表": [
+    { "id": 1001, "width": 30, "height": 30 },
+    { "id": 2001, "width": 50, "height": 50 }
+  ],
+  "地图配置": {
+    "基础大陆通用配置": {
+      "id": 0,
+      "name": "",
+      "resid": 1001,
+      "endlessresid": 0,
+      "crossbits": 7,
+      "issafemap": 1,
+      "endlessmap": 0,
+      "broadcastroles": 1,
+      "scenegroup": 0,
+      "SafeAreas": [
+        {
+          "ltx": 0,
+          "lty": 0,
+          "rbx": 100,
+          "rby": 100
+        }
+      ],
+      "StartPoints": [
+        {
+          "x": 50,
+          "y": 50,
+          "r": 10
+        }
+      ]
+    },
+    "野外通用配置": {
+      "id": 0,
+      "name": "",
+      "resid": 2001,
+      "endlessresid": 0,
+      "crossbits": 0,
+      "issafemap": 0,
+      "endlessmap": 0,
+      "broadcastroles": 1,
+      "scenegroup": 0,
+      "SafeAreas": [
+      ],
+      "StartPoints": [
+        {
+          "x": 50,
+          "y": 50,
+          "r": 10
+        }
+      ]
+    },
+    "野外地图层数": [
+      "一层",
+      "二层",
+      "三层",
+      "四层",
+      "五层"
+    ],
+    "基础大陆地图命名": "大陆"
+  },
+  "刷新配置": {
+    "野外刷怪配置": {
+      "一层": [
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 30,
+          "refreshinterval": 600,
+          "mon": "BOSS"
+        }
+      ],
+      "二层": [
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 30,
+          "refreshinterval": 600,
+          "mon": "BOSS"
+        },
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 1,
+          "refreshinterval": 3600,
+          "mon": "精英BOSS"
+        }
+      ],
+      "三层": [
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 30,
+          "refreshinterval": 600,
+          "mon": "BOSS"
+        },
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 2,
+          "refreshinterval": 3600,
+          "mon": "精英BOSS"
+        }
+      ],
+      "四层": [
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 30,
+          "refreshinterval": 600,
+          "mon": "BOSS"
+        },
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 1,
+          "refreshinterval": 21600,
+          "mon": "超级BOSS"
+        }
+      ],
+      "五层": [
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 30,
+          "refreshinterval": 600,
+          "mon": "BOSS"
+        },
+        {
+          "pos": {
+            "x": 50,
+            "y": 50,
+            "r": -1
+          },
+          "count": 1,
+          "refreshinterval": 43200,
+          "mon": "终极BOSS"
+        }
+      ]
+    }
+  }
+}

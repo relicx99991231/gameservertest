@@ -1,0 +1,93 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32519.379
+MinimumVisualStudioVersion = 15.0.28016.0
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "游戏组件", "游戏组件", "{2A8CEAD7-3BB8-4433-9A6E-26B79DDB7348}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "文字类游戏", "文字类游戏", "{BF3D203B-A6FD-4FE6-B543-E3844B4A2E0F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "全局定义", "全局定义", "{3263D819-1765-405B-A7CC-A16FB46D1705}"
+	ProjectSection(SolutionItems) = preProject
+		..\全局定义\Apis.h = ..\全局定义\Apis.h
+		..\全局定义\ConditionVariable.h = ..\全局定义\ConditionVariable.h
+		..\全局定义\Defines.h = ..\全局定义\Defines.h
+		..\全局定义\Encrypt.h = ..\全局定义\Encrypt.h
+		..\全局定义\Events.h = ..\全局定义\Events.h
+		..\全局定义\FDB.h = ..\全局定义\FDB.h
+		..\全局定义\FileSystem.h = ..\全局定义\FileSystem.h
+		..\全局定义\GameInterfaces.h = ..\全局定义\GameInterfaces.h
+		..\全局定义\HashTable.h = ..\全局定义\HashTable.h
+		..\全局定义\Json.h = ..\全局定义\Json.h
+		..\全局定义\ListHead.h = ..\全局定义\ListHead.h
+		..\全局定义\Locker.h = ..\全局定义\Locker.h
+		..\全局定义\MD5.h = ..\全局定义\MD5.h
+		..\全局定义\MemoryPool.h = ..\全局定义\MemoryPool.h
+		..\全局定义\Module.h = ..\全局定义\Module.h
+		..\全局定义\NetSocket.h = ..\全局定义\NetSocket.h
+		..\全局定义\NString.h = ..\全局定义\NString.h
+		..\全局定义\PakFile.h = ..\全局定义\PakFile.h
+		..\全局定义\Precompile.h = ..\全局定义\Precompile.h
+		..\全局定义\Random.h = ..\全局定义\Random.h
+		..\全局定义\SHA1.h = ..\全局定义\SHA1.h
+		..\全局定义\Structs.h = ..\全局定义\Structs.h
+		..\全局定义\Thread.h = ..\全局定义\Thread.h
+		..\全局定义\Types.h = ..\全局定义\Types.h
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "虚拟修真界", "文字游戏类\虚拟修真界\XuNiXiuZhenJie.vcxproj", "{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "传奇类游戏", "传奇类游戏", "{65BC6724-4B91-4D72-ADDC-AEC5DBB27360}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "传奇", "传奇类\传奇\ChuanQi.vcxproj", "{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "传奇功能脚本", "传奇功能脚本", "{DDBB12A3-AA2E-4F73-9E5B-A41316E233B8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "传奇脚本接口", "传奇脚本接口", "{A9AA7D10-0739-4F64-BE12-BFD457021EF5}"
+	ProjectSection(SolutionItems) = preProject
+		传奇类\传奇脚本接口\ScriptInterface.h = 传奇类\传奇脚本接口\ScriptInterface.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "脚本引擎", "脚本引擎", "{5E444C32-208B-45BE-B546-DF5DCE680319}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}.Debug|x64.ActiveCfg = Debug|x64
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}.Debug|x64.Build.0 = Debug|x64
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}.Debug|x86.ActiveCfg = Debug|x64
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}.Debug|x86.Build.0 = Debug|x64
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}.Release|x64.ActiveCfg = Release|x64
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}.Release|x64.Build.0 = Release|x64
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}.Release|x86.ActiveCfg = Release|x64
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8}.Release|x86.Build.0 = Release|x64
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}.Debug|x64.ActiveCfg = Debug|x64
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}.Debug|x64.Build.0 = Debug|x64
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}.Debug|x86.ActiveCfg = Debug|x64
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}.Debug|x86.Build.0 = Debug|x64
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}.Release|x64.ActiveCfg = Release|x64
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}.Release|x64.Build.0 = Release|x64
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}.Release|x86.ActiveCfg = Release|x64
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5}.Release|x86.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BF3D203B-A6FD-4FE6-B543-E3844B4A2E0F} = {2A8CEAD7-3BB8-4433-9A6E-26B79DDB7348}
+		{30563044-1394-4AE1-A1CF-F35B1B4CEFD8} = {BF3D203B-A6FD-4FE6-B543-E3844B4A2E0F}
+		{65BC6724-4B91-4D72-ADDC-AEC5DBB27360} = {2A8CEAD7-3BB8-4433-9A6E-26B79DDB7348}
+		{B34C47AC-FE5C-4885-ACEA-46F85D4217B5} = {65BC6724-4B91-4D72-ADDC-AEC5DBB27360}
+		{DDBB12A3-AA2E-4F73-9E5B-A41316E233B8} = {65BC6724-4B91-4D72-ADDC-AEC5DBB27360}
+		{A9AA7D10-0739-4F64-BE12-BFD457021EF5} = {65BC6724-4B91-4D72-ADDC-AEC5DBB27360}
+		{5E444C32-208B-45BE-B546-DF5DCE680319} = {2A8CEAD7-3BB8-4433-9A6E-26B79DDB7348}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4E8C173F-8CD3-43F3-BD17-006945143D7A}
+	EndGlobalSection
+EndGlobal

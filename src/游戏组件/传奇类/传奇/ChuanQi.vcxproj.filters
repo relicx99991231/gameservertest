@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="其他文件">
+      <UniqueIdentifier>{e6b03eef-3920-4ca5-8227-e325495041e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="桌子接口">
+      <UniqueIdentifier>{719313fe-2872-4dff-a58b-6773b382c95e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="模块接口">
+      <UniqueIdentifier>{9aaeed92-f20a-4f96-aa72-0e896d72ab0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏逻辑">
+      <UniqueIdentifier>{8383069b-b9cd-43ff-90e1-30edee729ec7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏逻辑\主逻辑">
+      <UniqueIdentifier>{7997338c-d112-48f1-9ff7-2b5228b51897}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏逻辑\消息定义">
+      <UniqueIdentifier>{56ba5bb4-69ee-4818-a507-fa1898309bca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏逻辑\玩家">
+      <UniqueIdentifier>{e73ee871-3071-4108-bf0d-e09d20d08355}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块">
+      <UniqueIdentifier>{6c0b320b-2e98-432c-b602-5f446698d951}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\单位">
+      <UniqueIdentifier>{6b94f9b2-31b9-4238-bdc7-ffed1a5fc698}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\场景">
+      <UniqueIdentifier>{33142ffa-c804-4be6-b5aa-164080636c09}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件">
+      <UniqueIdentifier>{ad5adfce-e3a8-46d5-a4ae-c299b2a4dbd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\爆率配置">
+      <UniqueIdentifier>{82952af8-fe79-4c63-91d0-46021eca98ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\词缀配置">
+      <UniqueIdentifier>{1e1bd7e9-5e56-4a61-b67b-0b65817d6d11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\物品配置">
+      <UniqueIdentifier>{774e052b-fb5a-43ea-ad01-2954d255082f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\怪物配置">
+      <UniqueIdentifier>{9e7a7ae2-a066-46e8-b377-e23767ba482f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\NPC配置">
+      <UniqueIdentifier>{9d573c54-15cd-4f02-a772-c19bf03052c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\角色配置">
+      <UniqueIdentifier>{38529dcc-ef51-44c3-8f85-6ce5dd1ec15b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\场景配置">
+      <UniqueIdentifier>{dad0dc20-79bb-4f79-aa94-28ac0ec608a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\场景\场景逻辑">
+      <UniqueIdentifier>{e6a9680d-28da-48d3-9a10-cf93aead2d0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\场景\场景逻辑\AI">
+      <UniqueIdentifier>{5731a19b-c233-4c35-90f8-dce20033b19d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\场景\场景逻辑\掉落">
+      <UniqueIdentifier>{a05d58b9-ddc0-4b69-9ae9-a26f560528c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\场景\场景逻辑\定时器">
+      <UniqueIdentifier>{015fd0d6-7cd5-48a9-8c57-e0f074be3c9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\场景\场景逻辑\基础逻辑">
+      <UniqueIdentifier>{9391173d-40e7-49ae-af36-c9071230cc5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\场景\场景逻辑\事件消息">
+      <UniqueIdentifier>{bca40eb0-9dec-4438-9112-f555dafa74ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\场景\场景逻辑\坐标接口">
+      <UniqueIdentifier>{8ea67094-6faf-4b1a-80f6-53cd7b7e3d00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\装备表">
+      <UniqueIdentifier>{dc40fe9f-b4ff-4a8c-9898-a6a7bb0cf510}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="XML">
+      <UniqueIdentifier>{02f7a42f-6653-4bfb-b605-9122f82f552b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="缓存">
+      <UniqueIdentifier>{3544fb8b-2d48-49f4-95d4-2915a806957a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\配置文件\全局常量">
+      <UniqueIdentifier>{db05b294-2b8f-4a44-9640-8a6e27d0b551}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="游戏功能模块\脚本引擎">
+      <UniqueIdentifier>{9764f9f0-bef6-4b01-9c94-537984cbf6ab}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>其他文件</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>其他文件</Filter>
+    </ClCompile>
+    <ClCompile Include="GameLogic.cpp">
+      <Filter>游戏逻辑\主逻辑</Filter>
+    </ClCompile>
+    <ClCompile Include="GamePlayer.cpp">
+      <Filter>游戏逻辑\玩家</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameInstance.cpp">
+      <Filter>游戏功能模块</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameMemoryManager.cpp">
+      <Filter>游戏功能模块</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameMap.cpp">
+      <Filter>游戏功能模块\场景</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameScene.cpp">
+      <Filter>游戏功能模块\场景</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneManager.cpp">
+      <Filter>游戏功能模块\场景</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameUnit.cpp">
+      <Filter>游戏功能模块\单位</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameUnitManager.cpp">
+      <Filter>游戏功能模块\单位</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameGlobalData.cpp">
+      <Filter>游戏功能模块\配置文件</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_DropTable.cpp">
+      <Filter>游戏功能模块\配置文件\爆率配置</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_Affixs.cpp">
+      <Filter>游戏功能模块\配置文件\词缀配置</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_Goods.cpp">
+      <Filter>游戏功能模块\配置文件\物品配置</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_Monster.cpp">
+      <Filter>游戏功能模块\配置文件\怪物配置</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_RoleGen.cpp">
+      <Filter>游戏功能模块\配置文件\角色配置</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_NPC.cpp">
+      <Filter>游戏功能模块\配置文件\NPC配置</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_Scene.cpp">
+      <Filter>游戏功能模块\配置文件\场景配置</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_MonAI.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_Drop.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\掉落</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_BaseAIAPI.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_Timer.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\定时器</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_Logic.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\基础逻辑</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_BuildEvents.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\事件消息</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_SceneEvents.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\事件消息</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_PositionAPI.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\坐标接口</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameSceneLogic_PositionAPIObject.cpp">
+      <Filter>游戏功能模块\场景\场景逻辑\坐标接口</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_EquipTable.cpp">
+      <Filter>游戏功能模块\配置文件\装备表</Filter>
+    </ClCompile>
+    <ClCompile Include="tinyxml2.cpp">
+      <Filter>XML</Filter>
+    </ClCompile>
+    <ClCompile Include="TemploryBuffer.cpp">
+      <Filter>缓存</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\GameRules_GlobalConstants.cpp">
+      <Filter>游戏功能模块\配置文件\全局常量</Filter>
+    </ClCompile>
+    <ClCompile Include="功能模块\ScriptEngine.cpp">
+      <Filter>游戏功能模块\脚本引擎</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>其他文件</Filter>
+    </ClInclude>
+    <ClInclude Include="TableFrameSink.h">
+      <Filter>桌子接口</Filter>
+    </ClInclude>
+    <ClInclude Include="ModuleInterface.h">
+      <Filter>模块接口</Filter>
+    </ClInclude>
+    <ClInclude Include="GameCMD.h">
+      <Filter>游戏逻辑\消息定义</Filter>
+    </ClInclude>
+    <ClInclude Include="GameLogic.h">
+      <Filter>游戏逻辑\主逻辑</Filter>
+    </ClInclude>
+    <ClInclude Include="GamePlayer.h">
+      <Filter>游戏逻辑\玩家</Filter>
+    </ClInclude>
+    <ClInclude Include="GameDefines.h">
+      <Filter>游戏逻辑\消息定义</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\AllIncludes.h">
+      <Filter>游戏功能模块</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameBuff.h">
+      <Filter>游戏功能模块</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameInstance.h">
+      <Filter>游戏功能模块</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameInterfaces.h">
+      <Filter>游戏功能模块</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameMemoryManager.h">
+      <Filter>游戏功能模块</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameSkill.h">
+      <Filter>游戏功能模块</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_GameFeatures.h">
+      <Filter>游戏功能模块\配置文件</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameMap.h">
+      <Filter>游戏功能模块\场景</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameScene.h">
+      <Filter>游戏功能模块\场景</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameSceneDefines.h">
+      <Filter>游戏功能模块\场景</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameSceneEvents.h">
+      <Filter>游戏功能模块\场景</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameSceneManager.h">
+      <Filter>游戏功能模块\场景</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameUnit.h">
+      <Filter>游戏功能模块\单位</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameUnitManager.h">
+      <Filter>游戏功能模块\单位</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameGlobalData.h">
+      <Filter>游戏功能模块\配置文件</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameConfigureFiles.h">
+      <Filter>游戏功能模块\配置文件</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_DropTable.h">
+      <Filter>游戏功能模块\配置文件\爆率配置</Filter>
+    </ClInclude>
+    <ClInclude Include="GameCMDDefines.h">
+      <Filter>游戏逻辑\消息定义</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_Affixs.h">
+      <Filter>游戏功能模块\配置文件\词缀配置</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_Goods.h">
+      <Filter>游戏功能模块\配置文件\物品配置</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_Monster.h">
+      <Filter>游戏功能模块\配置文件\怪物配置</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_RoleGen.h">
+      <Filter>游戏功能模块\配置文件\角色配置</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_NPC.h">
+      <Filter>游戏功能模块\配置文件\NPC配置</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_Scene.h">
+      <Filter>游戏功能模块\配置文件\场景配置</Filter>
+    </ClInclude>
+    <ClInclude Include="GameStructDefines.h">
+      <Filter>游戏逻辑\消息定义</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_EquipTable.h">
+      <Filter>游戏功能模块\配置文件\装备表</Filter>
+    </ClInclude>
+    <ClInclude Include="tinyxml2.h">
+      <Filter>XML</Filter>
+    </ClInclude>
+    <ClInclude Include="XMLHelper.h">
+      <Filter>XML</Filter>
+    </ClInclude>
+    <ClInclude Include="TemploryBuffer.h">
+      <Filter>缓存</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\GameRules_GlobalConstants.h">
+      <Filter>游戏功能模块\配置文件\全局常量</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\ScriptEngine.h">
+      <Filter>游戏功能模块\脚本引擎</Filter>
+    </ClInclude>
+    <ClInclude Include="功能模块\NPCScripts.h">
+      <Filter>游戏功能模块\脚本引擎</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

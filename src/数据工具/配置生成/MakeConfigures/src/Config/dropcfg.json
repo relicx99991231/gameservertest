@@ -1,0 +1,56 @@
+﻿{
+  "备注": "",
+  "物品爆率表配置": {
+    "装备类型权重": {
+      "武器": 1000,
+      "衣服": 1500,
+      "头盔": 2000,
+      "项链": 1800,
+      "手镯": 2000,
+      "戒指": 2000
+    },
+    "等级丹权重": 1
+  },
+  "概率最大值": 1000000,
+  "怪物爆率配置": {
+    "BOSS": [
+      { "name": "等级丹", "rate": 10000, "times": 1, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 10000, "times": 1, "countmin": 1, "countmax": 1 }
+    ],
+    "精英BOSS": [
+      { "name": "等级丹", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+
+      { "name": "等级丹", "rate": 10000, "times": 5, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 10000, "times": 5, "countmin": 1, "countmax": 1 }
+    ],
+    "超级BOSS": [
+      { "name": "等级丹", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+
+      { "name": "等级丹", "rate": 10000, "times": 16, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 10000, "times": 16, "countmin": 1, "countmax": 1 }
+    ],
+    "终极BOSS": [
+      { "name": "等级丹", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+
+      { "name": "等级丹", "rate": 10000, "times": 23, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 10000, "times": 23, "countmin": 1, "countmax": 1 }
+    ],
+    "无敌BOSS": [
+      { "name": "等级丹", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+
+      { "name": "等级丹", "rate": 10000, "times": 31, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 10000, "times": 31, "countmin": 1, "countmax": 1 }
+    ],
+    "不朽BOSS": [
+      { "name": "等级丹", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 1000000, "times": 1, "countmin": 1, "countmax": 1 },
+
+      { "name": "等级丹", "rate": 10000, "times": 40, "countmin": 1, "countmax": 1 },
+      { "name": "装备", "rate": 10000, "times": 40, "countmin": 1, "countmax": 1 }
+    ]
+  }
+}

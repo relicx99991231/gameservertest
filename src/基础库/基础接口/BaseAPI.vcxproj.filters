@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="其他文件">
+      <UniqueIdentifier>{2b99f778-cc31-4efc-ab11-5fd1bec2a13b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="HTTP">
+      <UniqueIdentifier>{465528de-027b-4d0d-9549-7f7b343520c0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="导出接口">
+      <UniqueIdentifier>{6d82cef3-8299-4dca-a714-10b4c74ce662}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="导出接口\HTTP">
+      <UniqueIdentifier>{2472b5a6-0a3a-442d-905d-b9efe415f2da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="导出接口\短信">
+      <UniqueIdentifier>{222e3481-f3ea-466f-bae4-89ada846bced}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="导出接口\阿里API">
+      <UniqueIdentifier>{ed47c30b-4caf-42f3-b011-39228441a632}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="URL编码">
+      <UniqueIdentifier>{5188448d-db5a-4c01-a47b-cee2b90d95b2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AliAPI.cpp">
+      <Filter>导出接口\阿里API</Filter>
+    </ClCompile>
+    <ClCompile Include="BaseAPI.cpp">
+      <Filter>其他文件</Filter>
+    </ClCompile>
+    <ClCompile Include="SMSAPI.cpp">
+      <Filter>导出接口\短信</Filter>
+    </ClCompile>
+    <ClCompile Include="HttpConn.cpp">
+      <Filter>HTTP</Filter>
+    </ClCompile>
+    <ClCompile Include="HttpAPI.cpp">
+      <Filter>导出接口\HTTP</Filter>
+    </ClCompile>
+    <ClCompile Include="URLEncode.cpp">
+      <Filter>URL编码</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>其他文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="BaseAPI.def">
+      <Filter>其他文件</Filter>
+    </None>
+    <None Include="res\BaseAPI.rc2">
+      <Filter>其他文件</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BaseAPI.h">
+      <Filter>其他文件</Filter>
+    </ClInclude>
+    <ClInclude Include="HttpConn.h">
+      <Filter>HTTP</Filter>
+    </ClInclude>
+    <ClInclude Include="URLEncode.h">
+      <Filter>URL编码</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>其他文件</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>其他文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="BaseAPI.rc">
+      <Filter>其他文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

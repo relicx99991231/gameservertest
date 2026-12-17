@@ -1,0 +1,2509 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<Root>
+    <SceneInfo id="10001" name="青龙大陆" resid="1001" endlessresid="0" crossbits="7" issafemap="1" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+            <Item ltx="0" lty="0" rbx="100" rby="100" />
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="10002" name="雷龙大陆" resid="1001" endlessresid="0" crossbits="7" issafemap="1" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+            <Item ltx="0" lty="0" rbx="100" rby="100" />
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="10003" name="炎龙大陆" resid="1001" endlessresid="0" crossbits="7" issafemap="1" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+            <Item ltx="0" lty="0" rbx="100" rby="100" />
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="10004" name="火龙大陆" resid="1001" endlessresid="0" crossbits="7" issafemap="1" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+            <Item ltx="0" lty="0" rbx="100" rby="100" />
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="10005" name="天龙大陆" resid="1001" endlessresid="0" crossbits="7" issafemap="1" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+            <Item ltx="0" lty="0" rbx="100" rby="100" />
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="10006" name="圣龙大陆" resid="1001" endlessresid="0" crossbits="7" issafemap="1" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+            <Item ltx="0" lty="0" rbx="100" rby="100" />
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="10007" name="神龙大陆" resid="1001" endlessresid="0" crossbits="7" issafemap="1" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+            <Item ltx="0" lty="0" rbx="100" rby="100" />
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20000" name="青龙峡谷一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20001" name="青龙峡谷二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20002" name="青龙峡谷三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20003" name="青龙峡谷四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20004" name="青龙峡谷五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20100" name="青龙海岸一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20101" name="青龙海岸二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20102" name="青龙海岸三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20103" name="青龙海岸四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20104" name="青龙海岸五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20200" name="青龙古林一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20201" name="青龙古林二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20202" name="青龙古林三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20203" name="青龙古林四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20204" name="青龙古林五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20300" name="青龙沙漠一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20301" name="青龙沙漠二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20302" name="青龙沙漠三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20303" name="青龙沙漠四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20304" name="青龙沙漠五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20400" name="青龙雪山一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20401" name="青龙雪山二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20402" name="青龙雪山三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20403" name="青龙雪山四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20404" name="青龙雪山五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20500" name="青龙草原一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20501" name="青龙草原二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20502" name="青龙草原三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20503" name="青龙草原四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20504" name="青龙草原五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20600" name="青龙禁地一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20601" name="青龙禁地二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20602" name="青龙禁地三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20603" name="青龙禁地四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20604" name="青龙禁地五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20700" name="青龙天宫一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20701" name="青龙天宫二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20702" name="青龙天宫三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20703" name="青龙天宫四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20704" name="青龙天宫五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20800" name="青龙幻境一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20801" name="青龙幻境二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20802" name="青龙幻境三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20803" name="青龙幻境四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20804" name="青龙幻境五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20900" name="青龙神殿一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20901" name="青龙神殿二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20902" name="青龙神殿三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20903" name="青龙神殿四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="20904" name="青龙神殿五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21000" name="雷龙峡谷一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21001" name="雷龙峡谷二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21002" name="雷龙峡谷三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21003" name="雷龙峡谷四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21004" name="雷龙峡谷五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21100" name="雷龙海岸一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21101" name="雷龙海岸二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21102" name="雷龙海岸三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21103" name="雷龙海岸四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21104" name="雷龙海岸五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21200" name="雷龙古林一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21201" name="雷龙古林二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21202" name="雷龙古林三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21203" name="雷龙古林四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21204" name="雷龙古林五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21300" name="雷龙沙漠一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21301" name="雷龙沙漠二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21302" name="雷龙沙漠三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21303" name="雷龙沙漠四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21304" name="雷龙沙漠五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21400" name="雷龙雪山一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21401" name="雷龙雪山二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21402" name="雷龙雪山三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21403" name="雷龙雪山四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21404" name="雷龙雪山五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21500" name="雷龙草原一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21501" name="雷龙草原二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21502" name="雷龙草原三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21503" name="雷龙草原四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21504" name="雷龙草原五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21600" name="雷龙禁地一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21601" name="雷龙禁地二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21602" name="雷龙禁地三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21603" name="雷龙禁地四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21604" name="雷龙禁地五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21700" name="雷龙天宫一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21701" name="雷龙天宫二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21702" name="雷龙天宫三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21703" name="雷龙天宫四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21704" name="雷龙天宫五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21800" name="雷龙幻境一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21801" name="雷龙幻境二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21802" name="雷龙幻境三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21803" name="雷龙幻境四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21804" name="雷龙幻境五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21900" name="雷龙神殿一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21901" name="雷龙神殿二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21902" name="雷龙神殿三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21903" name="雷龙神殿四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="21904" name="雷龙神殿五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22000" name="炎龙峡谷一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22001" name="炎龙峡谷二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22002" name="炎龙峡谷三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22003" name="炎龙峡谷四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22004" name="炎龙峡谷五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22100" name="炎龙海岸一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22101" name="炎龙海岸二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22102" name="炎龙海岸三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22103" name="炎龙海岸四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22104" name="炎龙海岸五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22200" name="炎龙古林一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22201" name="炎龙古林二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22202" name="炎龙古林三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22203" name="炎龙古林四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22204" name="炎龙古林五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22300" name="炎龙沙漠一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22301" name="炎龙沙漠二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22302" name="炎龙沙漠三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22303" name="炎龙沙漠四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22304" name="炎龙沙漠五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22400" name="炎龙雪山一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22401" name="炎龙雪山二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22402" name="炎龙雪山三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22403" name="炎龙雪山四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22404" name="炎龙雪山五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22500" name="炎龙草原一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22501" name="炎龙草原二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22502" name="炎龙草原三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22503" name="炎龙草原四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22504" name="炎龙草原五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22600" name="炎龙禁地一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22601" name="炎龙禁地二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22602" name="炎龙禁地三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22603" name="炎龙禁地四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22604" name="炎龙禁地五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22700" name="炎龙天宫一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22701" name="炎龙天宫二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22702" name="炎龙天宫三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22703" name="炎龙天宫四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22704" name="炎龙天宫五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22800" name="炎龙幻境一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22801" name="炎龙幻境二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22802" name="炎龙幻境三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22803" name="炎龙幻境四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22804" name="炎龙幻境五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22900" name="炎龙神殿一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22901" name="炎龙神殿二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22902" name="炎龙神殿三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22903" name="炎龙神殿四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="22904" name="炎龙神殿五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23000" name="火龙峡谷一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23001" name="火龙峡谷二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23002" name="火龙峡谷三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23003" name="火龙峡谷四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23004" name="火龙峡谷五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23100" name="火龙海岸一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23101" name="火龙海岸二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23102" name="火龙海岸三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23103" name="火龙海岸四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23104" name="火龙海岸五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23200" name="火龙古林一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23201" name="火龙古林二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23202" name="火龙古林三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23203" name="火龙古林四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23204" name="火龙古林五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23300" name="火龙沙漠一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23301" name="火龙沙漠二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23302" name="火龙沙漠三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23303" name="火龙沙漠四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23304" name="火龙沙漠五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23400" name="火龙雪山一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23401" name="火龙雪山二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23402" name="火龙雪山三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23403" name="火龙雪山四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23404" name="火龙雪山五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23500" name="火龙草原一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23501" name="火龙草原二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23502" name="火龙草原三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23503" name="火龙草原四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23504" name="火龙草原五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23600" name="火龙禁地一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23601" name="火龙禁地二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23602" name="火龙禁地三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23603" name="火龙禁地四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23604" name="火龙禁地五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23700" name="火龙天宫一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23701" name="火龙天宫二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23702" name="火龙天宫三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23703" name="火龙天宫四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23704" name="火龙天宫五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23800" name="火龙幻境一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23801" name="火龙幻境二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23802" name="火龙幻境三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23803" name="火龙幻境四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23804" name="火龙幻境五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23900" name="火龙神殿一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23901" name="火龙神殿二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23902" name="火龙神殿三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23903" name="火龙神殿四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="23904" name="火龙神殿五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24000" name="天龙峡谷一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24001" name="天龙峡谷二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24002" name="天龙峡谷三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24003" name="天龙峡谷四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24004" name="天龙峡谷五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24100" name="天龙海岸一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24101" name="天龙海岸二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24102" name="天龙海岸三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24103" name="天龙海岸四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24104" name="天龙海岸五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24200" name="天龙古林一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24201" name="天龙古林二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24202" name="天龙古林三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24203" name="天龙古林四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24204" name="天龙古林五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24300" name="天龙沙漠一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24301" name="天龙沙漠二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24302" name="天龙沙漠三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24303" name="天龙沙漠四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24304" name="天龙沙漠五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24400" name="天龙雪山一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24401" name="天龙雪山二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24402" name="天龙雪山三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24403" name="天龙雪山四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24404" name="天龙雪山五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24500" name="天龙草原一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24501" name="天龙草原二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24502" name="天龙草原三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24503" name="天龙草原四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24504" name="天龙草原五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24600" name="天龙禁地一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24601" name="天龙禁地二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24602" name="天龙禁地三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24603" name="天龙禁地四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24604" name="天龙禁地五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24700" name="天龙天宫一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24701" name="天龙天宫二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24702" name="天龙天宫三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24703" name="天龙天宫四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24704" name="天龙天宫五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24800" name="天龙幻境一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24801" name="天龙幻境二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24802" name="天龙幻境三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24803" name="天龙幻境四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24804" name="天龙幻境五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24900" name="天龙神殿一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24901" name="天龙神殿二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24902" name="天龙神殿三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24903" name="天龙神殿四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="24904" name="天龙神殿五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25000" name="圣龙峡谷一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25001" name="圣龙峡谷二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25002" name="圣龙峡谷三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25003" name="圣龙峡谷四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25004" name="圣龙峡谷五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25100" name="圣龙海岸一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25101" name="圣龙海岸二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25102" name="圣龙海岸三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25103" name="圣龙海岸四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25104" name="圣龙海岸五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25200" name="圣龙古林一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25201" name="圣龙古林二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25202" name="圣龙古林三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25203" name="圣龙古林四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25204" name="圣龙古林五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25300" name="圣龙沙漠一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25301" name="圣龙沙漠二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25302" name="圣龙沙漠三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25303" name="圣龙沙漠四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25304" name="圣龙沙漠五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25400" name="圣龙雪山一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25401" name="圣龙雪山二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25402" name="圣龙雪山三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25403" name="圣龙雪山四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25404" name="圣龙雪山五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25500" name="圣龙草原一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25501" name="圣龙草原二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25502" name="圣龙草原三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25503" name="圣龙草原四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25504" name="圣龙草原五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25600" name="圣龙禁地一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25601" name="圣龙禁地二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25602" name="圣龙禁地三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25603" name="圣龙禁地四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25604" name="圣龙禁地五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25700" name="圣龙天宫一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25701" name="圣龙天宫二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25702" name="圣龙天宫三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25703" name="圣龙天宫四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25704" name="圣龙天宫五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25800" name="圣龙幻境一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25801" name="圣龙幻境二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25802" name="圣龙幻境三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25803" name="圣龙幻境四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25804" name="圣龙幻境五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25900" name="圣龙神殿一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25901" name="圣龙神殿二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25902" name="圣龙神殿三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25903" name="圣龙神殿四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="25904" name="圣龙神殿五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26000" name="神龙峡谷一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26001" name="神龙峡谷二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26002" name="神龙峡谷三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26003" name="神龙峡谷四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26004" name="神龙峡谷五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26100" name="神龙海岸一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26101" name="神龙海岸二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26102" name="神龙海岸三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26103" name="神龙海岸四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26104" name="神龙海岸五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26200" name="神龙古林一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26201" name="神龙古林二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26202" name="神龙古林三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26203" name="神龙古林四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26204" name="神龙古林五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26300" name="神龙沙漠一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26301" name="神龙沙漠二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26302" name="神龙沙漠三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26303" name="神龙沙漠四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26304" name="神龙沙漠五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26400" name="神龙雪山一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26401" name="神龙雪山二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26402" name="神龙雪山三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26403" name="神龙雪山四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26404" name="神龙雪山五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26500" name="神龙草原一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26501" name="神龙草原二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26502" name="神龙草原三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26503" name="神龙草原四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26504" name="神龙草原五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26600" name="神龙禁地一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26601" name="神龙禁地二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26602" name="神龙禁地三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26603" name="神龙禁地四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26604" name="神龙禁地五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26700" name="神龙天宫一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26701" name="神龙天宫二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26702" name="神龙天宫三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26703" name="神龙天宫四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26704" name="神龙天宫五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26800" name="神龙幻境一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26801" name="神龙幻境二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26802" name="神龙幻境三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26803" name="神龙幻境四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26804" name="神龙幻境五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26900" name="神龙神殿一层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26901" name="神龙神殿二层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26902" name="神龙神殿三层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26903" name="神龙神殿四层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+    <SceneInfo id="26904" name="神龙神殿五层" resid="2001" endlessresid="0" crossbits="0" issafemap="0" endlessmap="0" broadcastroles="1" scenegroup="0" >
+        <SafeAreas>
+        </SafeAreas>
+        <StartPoints>
+            <Item x="50" y="50" r="10" />
+        </StartPoints>
+    </SceneInfo>
+</Root>

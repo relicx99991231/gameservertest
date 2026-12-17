@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<Root>
+    <Memory />
+    <Scene scenethreadnormalcount="4" scenethreadgroupcount="0" basescenerep="0" basescene="1|2|" />
+    <AI />
+    <Fight attackminrange="700" cleardeathmontime="180" />
+    <Unit />
+</Root>

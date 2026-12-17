@@ -1,0 +1,210 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32519.379
+MinimumVisualStudioVersion = 15.0.28016.0
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "内核引擎", "内核引擎", "{EBE23C67-23D1-4492-869A-DF1A3F3F601F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "游戏框架", "游戏框架", "{AEDEF87B-00D0-4EF8-B6D2-A68BD8376F1E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "消息定义", "消息定义", "{C7139BF9-DAF4-484E-B7A0-E6FE861C984A}"
+	ProjectSection(SolutionItems) = preProject
+		服务器组件\消息定义\CMD_Center.h = 服务器组件\消息定义\CMD_Center.h
+		服务器组件\消息定义\CMD_Defines.h = 服务器组件\消息定义\CMD_Defines.h
+		服务器组件\消息定义\CMD_Game.h = 服务器组件\消息定义\CMD_Game.h
+		服务器组件\消息定义\CMD_Gate.h = 服务器组件\消息定义\CMD_Gate.h
+		服务器组件\消息定义\CMD_Login.h = 服务器组件\消息定义\CMD_Login.h
+		服务器组件\消息定义\ReadMe.h = 服务器组件\消息定义\ReadMe.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "全局定义", "全局定义", "{7679EC4C-BF2B-4B69-8473-0DB10991847E}"
+	ProjectSection(SolutionItems) = preProject
+		全局定义\Apis.h = 全局定义\Apis.h
+		全局定义\ConditionVariable.h = 全局定义\ConditionVariable.h
+		全局定义\Defines.h = 全局定义\Defines.h
+		全局定义\Encrypt.h = 全局定义\Encrypt.h
+		全局定义\Events.h = 全局定义\Events.h
+		全局定义\FDB.h = 全局定义\FDB.h
+		全局定义\FileSystem.h = 全局定义\FileSystem.h
+		全局定义\GameInterfaces.h = 全局定义\GameInterfaces.h
+		全局定义\HashTable.h = 全局定义\HashTable.h
+		全局定义\Json.h = 全局定义\Json.h
+		全局定义\ListHead.h = 全局定义\ListHead.h
+		全局定义\Locker.h = 全局定义\Locker.h
+		全局定义\MD5.h = 全局定义\MD5.h
+		全局定义\MemoryPool.h = 全局定义\MemoryPool.h
+		全局定义\Module.h = 全局定义\Module.h
+		全局定义\NetSocket.h = 全局定义\NetSocket.h
+		全局定义\NString.h = 全局定义\NString.h
+		全局定义\PakFile.h = 全局定义\PakFile.h
+		全局定义\Precompile.h = 全局定义\Precompile.h
+		全局定义\Random.h = 全局定义\Random.h
+		全局定义\SHA1.h = 全局定义\SHA1.h
+		全局定义\Structs.h = 全局定义\Structs.h
+		全局定义\Thread.h = 全局定义\Thread.h
+		全局定义\Types.h = 全局定义\Types.h
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "基础库", "基础库", "{4B1D785C-B6FE-45C9-BE7E-18390FC82FE0}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "基础接口", "基础库\基础接口\BaseAPI.vcxproj", "{34AF676B-E028-4B70-9744-E3EC70741048}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8} = {9C0BB5F3-457E-4316-86E9-A4BC547D30B8}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "内核引擎", "内核引擎\KernelEngine.vcxproj", "{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "登录服务器", "服务器组件\登录服务器\LoginServer.vcxproj", "{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8} = {9C0BB5F3-457E-4316-86E9-A4BC547D30B8}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "中心服务器", "服务器组件\中心服务器\CenterServer.vcxproj", "{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8} = {9C0BB5F3-457E-4316-86E9-A4BC547D30B8}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "公共代码", "公共代码", "{CD697E07-3EAE-428D-8952-3A557FCE2FEA}"
+	ProjectSection(SolutionItems) = preProject
+		服务器组件\公共代码\FrameCommonDefines.h = 服务器组件\公共代码\FrameCommonDefines.h
+		服务器组件\公共代码\FrameCommonLogButtons.h = 服务器组件\公共代码\FrameCommonLogButtons.h
+		服务器组件\公共代码\FrameCommonStructs.h = 服务器组件\公共代码\FrameCommonStructs.h
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "短信服务器", "服务器组件\短信服务器\SMSServer.vcxproj", "{66E86B77-B82E-42B2-AC2B-31CAA87309E1}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "机器人服务器", "服务器组件\机器人服务器\RobotServer.vcxproj", "{69344606-01AA-4A2D-8452-596008D19AA0}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "网关服务器", "服务器组件\网关服务器\GateServer.vcxproj", "{291CA694-D0F0-42A5-BDDF-EA0230CDD991}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "数据库服务器", "服务器组件\数据库服务器\DBServer.vcxproj", "{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "服务器框架", "服务器框架", "{AD54780D-07AD-43C6-AC2B-D8671AFB2228}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "游戏服务器", "服务器组件\游戏服务器\GameServer.vcxproj", "{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Encryptor", "基础库\Encryptor\Encryptor.vcxproj", "{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CoreLib", "基础库\核心库\CoreLib.vcxproj", "{7143C162-EC3F-4869-AA25-4A4957783456}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34AF676B-E028-4B70-9744-E3EC70741048}.Debug|x64.ActiveCfg = Debug|x64
+		{34AF676B-E028-4B70-9744-E3EC70741048}.Debug|x64.Build.0 = Debug|x64
+		{34AF676B-E028-4B70-9744-E3EC70741048}.Debug|x86.ActiveCfg = Debug|x64
+		{34AF676B-E028-4B70-9744-E3EC70741048}.Debug|x86.Build.0 = Debug|x64
+		{34AF676B-E028-4B70-9744-E3EC70741048}.Release|x64.ActiveCfg = Release|x64
+		{34AF676B-E028-4B70-9744-E3EC70741048}.Release|x64.Build.0 = Release|x64
+		{34AF676B-E028-4B70-9744-E3EC70741048}.Release|x86.ActiveCfg = Release|x64
+		{34AF676B-E028-4B70-9744-E3EC70741048}.Release|x86.Build.0 = Release|x64
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}.Debug|x64.ActiveCfg = Debug|x64
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}.Debug|x64.Build.0 = Debug|x64
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}.Debug|x86.ActiveCfg = Debug|x64
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}.Debug|x86.Build.0 = Debug|x64
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}.Release|x64.ActiveCfg = Release|x64
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}.Release|x64.Build.0 = Release|x64
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}.Release|x86.ActiveCfg = Release|x64
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8}.Release|x86.Build.0 = Release|x64
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}.Debug|x64.ActiveCfg = Debug|x64
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}.Debug|x64.Build.0 = Debug|x64
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}.Debug|x86.ActiveCfg = Debug|x64
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}.Debug|x86.Build.0 = Debug|x64
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}.Release|x64.ActiveCfg = Release|x64
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}.Release|x64.Build.0 = Release|x64
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}.Release|x86.ActiveCfg = Release|x64
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6}.Release|x86.Build.0 = Release|x64
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}.Debug|x64.ActiveCfg = Debug|x64
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}.Debug|x64.Build.0 = Debug|x64
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}.Debug|x86.ActiveCfg = Debug|x64
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}.Debug|x86.Build.0 = Debug|x64
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}.Release|x64.ActiveCfg = Release|x64
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}.Release|x64.Build.0 = Release|x64
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}.Release|x86.ActiveCfg = Release|x64
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE}.Release|x86.Build.0 = Release|x64
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1}.Debug|x64.ActiveCfg = Debug|x64
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1}.Debug|x64.Build.0 = Debug|x64
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1}.Debug|x86.ActiveCfg = Debug|x64
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1}.Debug|x86.Build.0 = Debug|x64
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1}.Release|x64.ActiveCfg = Release|x64
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1}.Release|x64.Build.0 = Release|x64
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1}.Release|x86.ActiveCfg = Release|x64
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1}.Release|x86.Build.0 = Release|x64
+		{69344606-01AA-4A2D-8452-596008D19AA0}.Debug|x64.ActiveCfg = Debug|x64
+		{69344606-01AA-4A2D-8452-596008D19AA0}.Debug|x64.Build.0 = Debug|x64
+		{69344606-01AA-4A2D-8452-596008D19AA0}.Debug|x86.ActiveCfg = Debug|x64
+		{69344606-01AA-4A2D-8452-596008D19AA0}.Debug|x86.Build.0 = Debug|x64
+		{69344606-01AA-4A2D-8452-596008D19AA0}.Release|x64.ActiveCfg = Release|x64
+		{69344606-01AA-4A2D-8452-596008D19AA0}.Release|x64.Build.0 = Release|x64
+		{69344606-01AA-4A2D-8452-596008D19AA0}.Release|x86.ActiveCfg = Release|x64
+		{69344606-01AA-4A2D-8452-596008D19AA0}.Release|x86.Build.0 = Release|x64
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991}.Debug|x64.ActiveCfg = Debug|x64
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991}.Debug|x64.Build.0 = Debug|x64
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991}.Debug|x86.ActiveCfg = Debug|x64
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991}.Debug|x86.Build.0 = Debug|x64
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991}.Release|x64.ActiveCfg = Release|x64
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991}.Release|x64.Build.0 = Release|x64
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991}.Release|x86.ActiveCfg = Release|x64
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991}.Release|x86.Build.0 = Release|x64
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}.Debug|x64.ActiveCfg = Debug|x64
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}.Debug|x64.Build.0 = Debug|x64
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}.Debug|x86.ActiveCfg = Debug|x64
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}.Debug|x86.Build.0 = Debug|x64
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}.Release|x64.ActiveCfg = Release|x64
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}.Release|x64.Build.0 = Release|x64
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}.Release|x86.ActiveCfg = Release|x64
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F}.Release|x86.Build.0 = Release|x64
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}.Debug|x64.ActiveCfg = Debug|x64
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}.Debug|x64.Build.0 = Debug|x64
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}.Debug|x86.ActiveCfg = Debug|x64
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}.Debug|x86.Build.0 = Debug|x64
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}.Release|x64.ActiveCfg = Release|x64
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}.Release|x64.Build.0 = Release|x64
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}.Release|x86.ActiveCfg = Release|x64
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A}.Release|x86.Build.0 = Release|x64
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}.Debug|x64.ActiveCfg = Debug|x64
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}.Debug|x64.Build.0 = Debug|x64
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}.Debug|x86.ActiveCfg = Debug|x64
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}.Debug|x86.Build.0 = Debug|x64
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}.Release|x64.ActiveCfg = Release|x64
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}.Release|x64.Build.0 = Release|x64
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}.Release|x86.ActiveCfg = Release|x64
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73}.Release|x86.Build.0 = Release|x64
+		{7143C162-EC3F-4869-AA25-4A4957783456}.Debug|x64.ActiveCfg = Debug|x64
+		{7143C162-EC3F-4869-AA25-4A4957783456}.Debug|x64.Build.0 = Debug|x64
+		{7143C162-EC3F-4869-AA25-4A4957783456}.Debug|x86.ActiveCfg = Debug|Win32
+		{7143C162-EC3F-4869-AA25-4A4957783456}.Debug|x86.Build.0 = Debug|Win32
+		{7143C162-EC3F-4869-AA25-4A4957783456}.Release|x64.ActiveCfg = Release|x64
+		{7143C162-EC3F-4869-AA25-4A4957783456}.Release|x64.Build.0 = Release|x64
+		{7143C162-EC3F-4869-AA25-4A4957783456}.Release|x86.ActiveCfg = Release|Win32
+		{7143C162-EC3F-4869-AA25-4A4957783456}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C7139BF9-DAF4-484E-B7A0-E6FE861C984A} = {AEDEF87B-00D0-4EF8-B6D2-A68BD8376F1E}
+		{7679EC4C-BF2B-4B69-8473-0DB10991847E} = {AEDEF87B-00D0-4EF8-B6D2-A68BD8376F1E}
+		{34AF676B-E028-4B70-9744-E3EC70741048} = {4B1D785C-B6FE-45C9-BE7E-18390FC82FE0}
+		{9C0BB5F3-457E-4316-86E9-A4BC547D30B8} = {EBE23C67-23D1-4492-869A-DF1A3F3F601F}
+		{A706C30D-BBAB-44DC-A7B3-B64EE5F5DAA6} = {AD54780D-07AD-43C6-AC2B-D8671AFB2228}
+		{C122DEED-FBF7-4692-A3AD-4708B38A7DAE} = {AD54780D-07AD-43C6-AC2B-D8671AFB2228}
+		{CD697E07-3EAE-428D-8952-3A557FCE2FEA} = {AD54780D-07AD-43C6-AC2B-D8671AFB2228}
+		{66E86B77-B82E-42B2-AC2B-31CAA87309E1} = {AD54780D-07AD-43C6-AC2B-D8671AFB2228}
+		{69344606-01AA-4A2D-8452-596008D19AA0} = {AD54780D-07AD-43C6-AC2B-D8671AFB2228}
+		{291CA694-D0F0-42A5-BDDF-EA0230CDD991} = {AD54780D-07AD-43C6-AC2B-D8671AFB2228}
+		{AE1748CA-4DB3-4AA4-A4BB-B38D3E83985F} = {AD54780D-07AD-43C6-AC2B-D8671AFB2228}
+		{AD54780D-07AD-43C6-AC2B-D8671AFB2228} = {AEDEF87B-00D0-4EF8-B6D2-A68BD8376F1E}
+		{0D4E505A-4C60-4112-87F4-3A3C79AE8C5A} = {AD54780D-07AD-43C6-AC2B-D8671AFB2228}
+		{2B8E5572-2EB3-4FD2-9CC3-0355BE6B0B73} = {4B1D785C-B6FE-45C9-BE7E-18390FC82FE0}
+		{7143C162-EC3F-4869-AA25-4A4957783456} = {4B1D785C-B6FE-45C9-BE7E-18390FC82FE0}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5C997D58-4B04-4F5D-B840-0088B5CAE9D1}
+	EndGlobalSection
+EndGlobal

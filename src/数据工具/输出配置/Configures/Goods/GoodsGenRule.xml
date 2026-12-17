@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<Root>
+    <EquipQualityConfig>
+        <Quality0 affixratiomin="450" affixratiomax="550" weight="62253" affixcount="0" />
+        <Quality1 affixratiomin="900" affixratiomax="1100" weight="3276" affixcount="0" />
+        <Quality2 affixratiomin="1350" affixratiomax="1650" weight="6" affixcount="2" />
+        <Quality3 affixratiomin="2025" affixratiomax="2475" weight="0" affixcount="4" />
+        <Quality4 affixratiomin="3033" affixratiomax="3707" weight="0" affixcount="7" />
+        <Quality5 affixratiomin="4554" affixratiomax="5566" weight="0" affixcount="11" />
+        <Quality6 affixratiomin="6840" affixratiomax="8360" weight="0" affixcount="16" />
+        <Quality7 affixratiomin="10260" affixratiomax="12540" weight="0" affixcount="22" />
+        <Quality8 affixratiomin="15372" affixratiomax="18788" weight="0" affixcount="30" />
+        <Quality9 affixratiomin="23058" affixratiomax="28182" weight="0" affixcount="40" />
+    </EquipQualityConfig>
+</Root>

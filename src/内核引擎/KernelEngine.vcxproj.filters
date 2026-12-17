@@ -1,0 +1,217 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="日志模块">
+      <UniqueIdentifier>{dfdf0934-6eca-4f6a-8d52-56e39c101e22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="数据库模块">
+      <UniqueIdentifier>{3e1e8253-9146-4a70-90f5-bc676c8311fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="网络模块">
+      <UniqueIdentifier>{33a21e42-1bd6-4a56-9cf1-980571015a3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="消息队列">
+      <UniqueIdentifier>{581807f7-34ea-4b0d-8f13-bf480dab83d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="异常处理">
+      <UniqueIdentifier>{87e6ac07-9d69-4240-a89a-a44d0db3ff26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="定时器">
+      <UniqueIdentifier>{3e1c644d-92be-4a7b-b7f9-c13f317afd8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="数据队列">
+      <UniqueIdentifier>{35b90140-8339-4e08-98f0-a55bbe667f36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="随机数">
+      <UniqueIdentifier>{f14dfc9f-5210-47c9-a8f0-bc7ad825edf4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎">
+      <UniqueIdentifier>{bcef3c24-3b3c-4f8a-b077-8c35c995544f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="配置文件">
+      <UniqueIdentifier>{56b1f4d9-a8c4-4e75-9e8e-0a0814b8e5f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块">
+      <UniqueIdentifier>{b7f40822-8ade-4683-8a9b-06b0e79dd112}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块\日志模块">
+      <UniqueIdentifier>{e0d4dad6-6e5e-42c3-932f-7211e8b6aa71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块\数据库模块">
+      <UniqueIdentifier>{3170771e-3616-4bd8-92f3-ba7ea9e2bff5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块\定时器模块">
+      <UniqueIdentifier>{675926ad-f3c0-46ee-948e-3888880d6ada}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块\网络模块">
+      <UniqueIdentifier>{87495258-9bf5-4f16-8583-595344089993}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块\自定义命令模块">
+      <UniqueIdentifier>{b284834c-6f8f-4f3a-9f65-5de2617de155}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块\配置文件模块">
+      <UniqueIdentifier>{1defb16f-592a-4ce2-bfbf-d00fe1880c0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="防破解">
+      <UniqueIdentifier>{48fcbee6-a1b1-4a4b-af3e-b9d146e1f833}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块\Dll加载器">
+      <UniqueIdentifier>{3bed014d-1ec7-4091-9f13-99f4c9188a69}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Dll加载器">
+      <UniqueIdentifier>{143ed3cb-df59-4639-a501-02e65eaef457}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="内核引擎\导出模块\文件模块">
+      <UniqueIdentifier>{75114b7b-e5fc-4289-8f9a-a959715ece44}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BasesDatabase.h">
+      <Filter>数据库模块</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesLogger.h">
+      <Filter>日志模块</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesNetWorker.h">
+      <Filter>网络模块</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesConnection.h">
+      <Filter>网络模块</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesMessageQueue.h">
+      <Filter>消息队列</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesDump.h">
+      <Filter>异常处理</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesTimer.h">
+      <Filter>定时器</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesDataArray.h">
+      <Filter>数据队列</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesRandom.h">
+      <Filter>随机数</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesKernelEngine.h">
+      <Filter>内核引擎</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesIncludes.h">
+      <Filter>内核引擎</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesPrecompile.h">
+      <Filter>内核引擎</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesConfigure.h">
+      <Filter>配置文件</Filter>
+    </ClInclude>
+    <ClInclude Include="LoggerEngine.h">
+      <Filter>内核引擎\导出模块\日志模块</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesExportModules.h">
+      <Filter>内核引擎\导出模块</Filter>
+    </ClInclude>
+    <ClInclude Include="DatabaseEngine.h">
+      <Filter>内核引擎\导出模块\数据库模块</Filter>
+    </ClInclude>
+    <ClInclude Include="TimerEngine.h">
+      <Filter>内核引擎\导出模块\定时器模块</Filter>
+    </ClInclude>
+    <ClInclude Include="CommandEngine.h">
+      <Filter>内核引擎\导出模块\自定义命令模块</Filter>
+    </ClInclude>
+    <ClInclude Include="NetworkEngine.h">
+      <Filter>内核引擎\导出模块\网络模块</Filter>
+    </ClInclude>
+    <ClInclude Include="ConfigureEngine.h">
+      <Filter>内核引擎\导出模块\配置文件模块</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesAntiCrack.h">
+      <Filter>防破解</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesDllLoader.h">
+      <Filter>Dll加载器</Filter>
+    </ClInclude>
+    <ClInclude Include="DllLoaderEngine.h">
+      <Filter>内核引擎\导出模块\Dll加载器</Filter>
+    </ClInclude>
+    <ClInclude Include="BasesMemoryDllLoader.h">
+      <Filter>Dll加载器</Filter>
+    </ClInclude>
+    <ClInclude Include="FileEngine.h">
+      <Filter>内核引擎\导出模块\文件模块</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="BasesDump.cpp">
+      <Filter>异常处理</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesLogger.cpp">
+      <Filter>日志模块</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesMessageQueue.cpp">
+      <Filter>消息队列</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesNetWorker.cpp">
+      <Filter>网络模块</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesConnection.cpp">
+      <Filter>网络模块</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesDatabase.cpp">
+      <Filter>数据库模块</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesTimer.cpp">
+      <Filter>定时器</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesDataArray.cpp">
+      <Filter>数据队列</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesRandom.cpp">
+      <Filter>随机数</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesKernelEngine.cpp">
+      <Filter>内核引擎</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesConfigure.cpp">
+      <Filter>配置文件</Filter>
+    </ClCompile>
+    <ClCompile Include="LoggerEngine.cpp">
+      <Filter>内核引擎\导出模块\日志模块</Filter>
+    </ClCompile>
+    <ClCompile Include="DatabaseEngine.cpp">
+      <Filter>内核引擎\导出模块\数据库模块</Filter>
+    </ClCompile>
+    <ClCompile Include="TimerEngine.cpp">
+      <Filter>内核引擎\导出模块\定时器模块</Filter>
+    </ClCompile>
+    <ClCompile Include="CommandEngine.cpp">
+      <Filter>内核引擎\导出模块\自定义命令模块</Filter>
+    </ClCompile>
+    <ClCompile Include="NetworkEngine.cpp">
+      <Filter>内核引擎\导出模块\网络模块</Filter>
+    </ClCompile>
+    <ClCompile Include="ConfigureEngine.cpp">
+      <Filter>内核引擎\导出模块\配置文件模块</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesDllLoader.cpp">
+      <Filter>Dll加载器</Filter>
+    </ClCompile>
+    <ClCompile Include="DllLoaderEngine.cpp">
+      <Filter>内核引擎\导出模块\Dll加载器</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesMemoryDllLoader.cpp">
+      <Filter>Dll加载器</Filter>
+    </ClCompile>
+    <ClCompile Include="BasesAntiCrack.cpp">
+      <Filter>防破解</Filter>
+    </ClCompile>
+    <ClCompile Include="FileEngine.cpp">
+      <Filter>内核引擎\导出模块\文件模块</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

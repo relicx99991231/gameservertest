@@ -1,0 +1,1263 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<Root>
+    <Event id="10000" name="青龙峡谷BOSS" >
+        <Death droptableid="10001" />
+    </Event>
+    <Event id="10001" name="青龙峡谷精英BOSS" >
+        <Death droptableid="10002" />
+    </Event>
+    <Event id="10002" name="青龙峡谷超级BOSS" >
+        <Death droptableid="10003" />
+    </Event>
+    <Event id="10003" name="青龙峡谷终极BOSS" >
+        <Death droptableid="10004" />
+    </Event>
+    <Event id="10004" name="青龙峡谷无敌BOSS" >
+        <Death droptableid="10005" />
+    </Event>
+    <Event id="10005" name="青龙峡谷不朽BOSS" >
+        <Death droptableid="10006" />
+    </Event>
+    <Event id="10010" name="青龙海岸BOSS" >
+        <Death droptableid="10011" />
+    </Event>
+    <Event id="10011" name="青龙海岸精英BOSS" >
+        <Death droptableid="10012" />
+    </Event>
+    <Event id="10012" name="青龙海岸超级BOSS" >
+        <Death droptableid="10013" />
+    </Event>
+    <Event id="10013" name="青龙海岸终极BOSS" >
+        <Death droptableid="10014" />
+    </Event>
+    <Event id="10014" name="青龙海岸无敌BOSS" >
+        <Death droptableid="10015" />
+    </Event>
+    <Event id="10015" name="青龙海岸不朽BOSS" >
+        <Death droptableid="10016" />
+    </Event>
+    <Event id="10020" name="青龙古林BOSS" >
+        <Death droptableid="10021" />
+    </Event>
+    <Event id="10021" name="青龙古林精英BOSS" >
+        <Death droptableid="10022" />
+    </Event>
+    <Event id="10022" name="青龙古林超级BOSS" >
+        <Death droptableid="10023" />
+    </Event>
+    <Event id="10023" name="青龙古林终极BOSS" >
+        <Death droptableid="10024" />
+    </Event>
+    <Event id="10024" name="青龙古林无敌BOSS" >
+        <Death droptableid="10025" />
+    </Event>
+    <Event id="10025" name="青龙古林不朽BOSS" >
+        <Death droptableid="10026" />
+    </Event>
+    <Event id="10030" name="青龙沙漠BOSS" >
+        <Death droptableid="10031" />
+    </Event>
+    <Event id="10031" name="青龙沙漠精英BOSS" >
+        <Death droptableid="10032" />
+    </Event>
+    <Event id="10032" name="青龙沙漠超级BOSS" >
+        <Death droptableid="10033" />
+    </Event>
+    <Event id="10033" name="青龙沙漠终极BOSS" >
+        <Death droptableid="10034" />
+    </Event>
+    <Event id="10034" name="青龙沙漠无敌BOSS" >
+        <Death droptableid="10035" />
+    </Event>
+    <Event id="10035" name="青龙沙漠不朽BOSS" >
+        <Death droptableid="10036" />
+    </Event>
+    <Event id="10040" name="青龙雪山BOSS" >
+        <Death droptableid="10041" />
+    </Event>
+    <Event id="10041" name="青龙雪山精英BOSS" >
+        <Death droptableid="10042" />
+    </Event>
+    <Event id="10042" name="青龙雪山超级BOSS" >
+        <Death droptableid="10043" />
+    </Event>
+    <Event id="10043" name="青龙雪山终极BOSS" >
+        <Death droptableid="10044" />
+    </Event>
+    <Event id="10044" name="青龙雪山无敌BOSS" >
+        <Death droptableid="10045" />
+    </Event>
+    <Event id="10045" name="青龙雪山不朽BOSS" >
+        <Death droptableid="10046" />
+    </Event>
+    <Event id="10050" name="青龙草原BOSS" >
+        <Death droptableid="10051" />
+    </Event>
+    <Event id="10051" name="青龙草原精英BOSS" >
+        <Death droptableid="10052" />
+    </Event>
+    <Event id="10052" name="青龙草原超级BOSS" >
+        <Death droptableid="10053" />
+    </Event>
+    <Event id="10053" name="青龙草原终极BOSS" >
+        <Death droptableid="10054" />
+    </Event>
+    <Event id="10054" name="青龙草原无敌BOSS" >
+        <Death droptableid="10055" />
+    </Event>
+    <Event id="10055" name="青龙草原不朽BOSS" >
+        <Death droptableid="10056" />
+    </Event>
+    <Event id="10060" name="青龙禁地BOSS" >
+        <Death droptableid="10061" />
+    </Event>
+    <Event id="10061" name="青龙禁地精英BOSS" >
+        <Death droptableid="10062" />
+    </Event>
+    <Event id="10062" name="青龙禁地超级BOSS" >
+        <Death droptableid="10063" />
+    </Event>
+    <Event id="10063" name="青龙禁地终极BOSS" >
+        <Death droptableid="10064" />
+    </Event>
+    <Event id="10064" name="青龙禁地无敌BOSS" >
+        <Death droptableid="10065" />
+    </Event>
+    <Event id="10065" name="青龙禁地不朽BOSS" >
+        <Death droptableid="10066" />
+    </Event>
+    <Event id="10070" name="青龙天宫BOSS" >
+        <Death droptableid="10071" />
+    </Event>
+    <Event id="10071" name="青龙天宫精英BOSS" >
+        <Death droptableid="10072" />
+    </Event>
+    <Event id="10072" name="青龙天宫超级BOSS" >
+        <Death droptableid="10073" />
+    </Event>
+    <Event id="10073" name="青龙天宫终极BOSS" >
+        <Death droptableid="10074" />
+    </Event>
+    <Event id="10074" name="青龙天宫无敌BOSS" >
+        <Death droptableid="10075" />
+    </Event>
+    <Event id="10075" name="青龙天宫不朽BOSS" >
+        <Death droptableid="10076" />
+    </Event>
+    <Event id="10080" name="青龙幻境BOSS" >
+        <Death droptableid="10081" />
+    </Event>
+    <Event id="10081" name="青龙幻境精英BOSS" >
+        <Death droptableid="10082" />
+    </Event>
+    <Event id="10082" name="青龙幻境超级BOSS" >
+        <Death droptableid="10083" />
+    </Event>
+    <Event id="10083" name="青龙幻境终极BOSS" >
+        <Death droptableid="10084" />
+    </Event>
+    <Event id="10084" name="青龙幻境无敌BOSS" >
+        <Death droptableid="10085" />
+    </Event>
+    <Event id="10085" name="青龙幻境不朽BOSS" >
+        <Death droptableid="10086" />
+    </Event>
+    <Event id="10090" name="青龙神殿BOSS" >
+        <Death droptableid="10091" />
+    </Event>
+    <Event id="10091" name="青龙神殿精英BOSS" >
+        <Death droptableid="10092" />
+    </Event>
+    <Event id="10092" name="青龙神殿超级BOSS" >
+        <Death droptableid="10093" />
+    </Event>
+    <Event id="10093" name="青龙神殿终极BOSS" >
+        <Death droptableid="10094" />
+    </Event>
+    <Event id="10094" name="青龙神殿无敌BOSS" >
+        <Death droptableid="10095" />
+    </Event>
+    <Event id="10095" name="青龙神殿不朽BOSS" >
+        <Death droptableid="10096" />
+    </Event>
+    <Event id="10100" name="雷龙峡谷BOSS" >
+        <Death droptableid="10101" />
+    </Event>
+    <Event id="10101" name="雷龙峡谷精英BOSS" >
+        <Death droptableid="10102" />
+    </Event>
+    <Event id="10102" name="雷龙峡谷超级BOSS" >
+        <Death droptableid="10103" />
+    </Event>
+    <Event id="10103" name="雷龙峡谷终极BOSS" >
+        <Death droptableid="10104" />
+    </Event>
+    <Event id="10104" name="雷龙峡谷无敌BOSS" >
+        <Death droptableid="10105" />
+    </Event>
+    <Event id="10105" name="雷龙峡谷不朽BOSS" >
+        <Death droptableid="10106" />
+    </Event>
+    <Event id="10110" name="雷龙海岸BOSS" >
+        <Death droptableid="10111" />
+    </Event>
+    <Event id="10111" name="雷龙海岸精英BOSS" >
+        <Death droptableid="10112" />
+    </Event>
+    <Event id="10112" name="雷龙海岸超级BOSS" >
+        <Death droptableid="10113" />
+    </Event>
+    <Event id="10113" name="雷龙海岸终极BOSS" >
+        <Death droptableid="10114" />
+    </Event>
+    <Event id="10114" name="雷龙海岸无敌BOSS" >
+        <Death droptableid="10115" />
+    </Event>
+    <Event id="10115" name="雷龙海岸不朽BOSS" >
+        <Death droptableid="10116" />
+    </Event>
+    <Event id="10120" name="雷龙古林BOSS" >
+        <Death droptableid="10121" />
+    </Event>
+    <Event id="10121" name="雷龙古林精英BOSS" >
+        <Death droptableid="10122" />
+    </Event>
+    <Event id="10122" name="雷龙古林超级BOSS" >
+        <Death droptableid="10123" />
+    </Event>
+    <Event id="10123" name="雷龙古林终极BOSS" >
+        <Death droptableid="10124" />
+    </Event>
+    <Event id="10124" name="雷龙古林无敌BOSS" >
+        <Death droptableid="10125" />
+    </Event>
+    <Event id="10125" name="雷龙古林不朽BOSS" >
+        <Death droptableid="10126" />
+    </Event>
+    <Event id="10130" name="雷龙沙漠BOSS" >
+        <Death droptableid="10131" />
+    </Event>
+    <Event id="10131" name="雷龙沙漠精英BOSS" >
+        <Death droptableid="10132" />
+    </Event>
+    <Event id="10132" name="雷龙沙漠超级BOSS" >
+        <Death droptableid="10133" />
+    </Event>
+    <Event id="10133" name="雷龙沙漠终极BOSS" >
+        <Death droptableid="10134" />
+    </Event>
+    <Event id="10134" name="雷龙沙漠无敌BOSS" >
+        <Death droptableid="10135" />
+    </Event>
+    <Event id="10135" name="雷龙沙漠不朽BOSS" >
+        <Death droptableid="10136" />
+    </Event>
+    <Event id="10140" name="雷龙雪山BOSS" >
+        <Death droptableid="10141" />
+    </Event>
+    <Event id="10141" name="雷龙雪山精英BOSS" >
+        <Death droptableid="10142" />
+    </Event>
+    <Event id="10142" name="雷龙雪山超级BOSS" >
+        <Death droptableid="10143" />
+    </Event>
+    <Event id="10143" name="雷龙雪山终极BOSS" >
+        <Death droptableid="10144" />
+    </Event>
+    <Event id="10144" name="雷龙雪山无敌BOSS" >
+        <Death droptableid="10145" />
+    </Event>
+    <Event id="10145" name="雷龙雪山不朽BOSS" >
+        <Death droptableid="10146" />
+    </Event>
+    <Event id="10150" name="雷龙草原BOSS" >
+        <Death droptableid="10151" />
+    </Event>
+    <Event id="10151" name="雷龙草原精英BOSS" >
+        <Death droptableid="10152" />
+    </Event>
+    <Event id="10152" name="雷龙草原超级BOSS" >
+        <Death droptableid="10153" />
+    </Event>
+    <Event id="10153" name="雷龙草原终极BOSS" >
+        <Death droptableid="10154" />
+    </Event>
+    <Event id="10154" name="雷龙草原无敌BOSS" >
+        <Death droptableid="10155" />
+    </Event>
+    <Event id="10155" name="雷龙草原不朽BOSS" >
+        <Death droptableid="10156" />
+    </Event>
+    <Event id="10160" name="雷龙禁地BOSS" >
+        <Death droptableid="10161" />
+    </Event>
+    <Event id="10161" name="雷龙禁地精英BOSS" >
+        <Death droptableid="10162" />
+    </Event>
+    <Event id="10162" name="雷龙禁地超级BOSS" >
+        <Death droptableid="10163" />
+    </Event>
+    <Event id="10163" name="雷龙禁地终极BOSS" >
+        <Death droptableid="10164" />
+    </Event>
+    <Event id="10164" name="雷龙禁地无敌BOSS" >
+        <Death droptableid="10165" />
+    </Event>
+    <Event id="10165" name="雷龙禁地不朽BOSS" >
+        <Death droptableid="10166" />
+    </Event>
+    <Event id="10170" name="雷龙天宫BOSS" >
+        <Death droptableid="10171" />
+    </Event>
+    <Event id="10171" name="雷龙天宫精英BOSS" >
+        <Death droptableid="10172" />
+    </Event>
+    <Event id="10172" name="雷龙天宫超级BOSS" >
+        <Death droptableid="10173" />
+    </Event>
+    <Event id="10173" name="雷龙天宫终极BOSS" >
+        <Death droptableid="10174" />
+    </Event>
+    <Event id="10174" name="雷龙天宫无敌BOSS" >
+        <Death droptableid="10175" />
+    </Event>
+    <Event id="10175" name="雷龙天宫不朽BOSS" >
+        <Death droptableid="10176" />
+    </Event>
+    <Event id="10180" name="雷龙幻境BOSS" >
+        <Death droptableid="10181" />
+    </Event>
+    <Event id="10181" name="雷龙幻境精英BOSS" >
+        <Death droptableid="10182" />
+    </Event>
+    <Event id="10182" name="雷龙幻境超级BOSS" >
+        <Death droptableid="10183" />
+    </Event>
+    <Event id="10183" name="雷龙幻境终极BOSS" >
+        <Death droptableid="10184" />
+    </Event>
+    <Event id="10184" name="雷龙幻境无敌BOSS" >
+        <Death droptableid="10185" />
+    </Event>
+    <Event id="10185" name="雷龙幻境不朽BOSS" >
+        <Death droptableid="10186" />
+    </Event>
+    <Event id="10190" name="雷龙神殿BOSS" >
+        <Death droptableid="10191" />
+    </Event>
+    <Event id="10191" name="雷龙神殿精英BOSS" >
+        <Death droptableid="10192" />
+    </Event>
+    <Event id="10192" name="雷龙神殿超级BOSS" >
+        <Death droptableid="10193" />
+    </Event>
+    <Event id="10193" name="雷龙神殿终极BOSS" >
+        <Death droptableid="10194" />
+    </Event>
+    <Event id="10194" name="雷龙神殿无敌BOSS" >
+        <Death droptableid="10195" />
+    </Event>
+    <Event id="10195" name="雷龙神殿不朽BOSS" >
+        <Death droptableid="10196" />
+    </Event>
+    <Event id="10200" name="炎龙峡谷BOSS" >
+        <Death droptableid="10201" />
+    </Event>
+    <Event id="10201" name="炎龙峡谷精英BOSS" >
+        <Death droptableid="10202" />
+    </Event>
+    <Event id="10202" name="炎龙峡谷超级BOSS" >
+        <Death droptableid="10203" />
+    </Event>
+    <Event id="10203" name="炎龙峡谷终极BOSS" >
+        <Death droptableid="10204" />
+    </Event>
+    <Event id="10204" name="炎龙峡谷无敌BOSS" >
+        <Death droptableid="10205" />
+    </Event>
+    <Event id="10205" name="炎龙峡谷不朽BOSS" >
+        <Death droptableid="10206" />
+    </Event>
+    <Event id="10210" name="炎龙海岸BOSS" >
+        <Death droptableid="10211" />
+    </Event>
+    <Event id="10211" name="炎龙海岸精英BOSS" >
+        <Death droptableid="10212" />
+    </Event>
+    <Event id="10212" name="炎龙海岸超级BOSS" >
+        <Death droptableid="10213" />
+    </Event>
+    <Event id="10213" name="炎龙海岸终极BOSS" >
+        <Death droptableid="10214" />
+    </Event>
+    <Event id="10214" name="炎龙海岸无敌BOSS" >
+        <Death droptableid="10215" />
+    </Event>
+    <Event id="10215" name="炎龙海岸不朽BOSS" >
+        <Death droptableid="10216" />
+    </Event>
+    <Event id="10220" name="炎龙古林BOSS" >
+        <Death droptableid="10221" />
+    </Event>
+    <Event id="10221" name="炎龙古林精英BOSS" >
+        <Death droptableid="10222" />
+    </Event>
+    <Event id="10222" name="炎龙古林超级BOSS" >
+        <Death droptableid="10223" />
+    </Event>
+    <Event id="10223" name="炎龙古林终极BOSS" >
+        <Death droptableid="10224" />
+    </Event>
+    <Event id="10224" name="炎龙古林无敌BOSS" >
+        <Death droptableid="10225" />
+    </Event>
+    <Event id="10225" name="炎龙古林不朽BOSS" >
+        <Death droptableid="10226" />
+    </Event>
+    <Event id="10230" name="炎龙沙漠BOSS" >
+        <Death droptableid="10231" />
+    </Event>
+    <Event id="10231" name="炎龙沙漠精英BOSS" >
+        <Death droptableid="10232" />
+    </Event>
+    <Event id="10232" name="炎龙沙漠超级BOSS" >
+        <Death droptableid="10233" />
+    </Event>
+    <Event id="10233" name="炎龙沙漠终极BOSS" >
+        <Death droptableid="10234" />
+    </Event>
+    <Event id="10234" name="炎龙沙漠无敌BOSS" >
+        <Death droptableid="10235" />
+    </Event>
+    <Event id="10235" name="炎龙沙漠不朽BOSS" >
+        <Death droptableid="10236" />
+    </Event>
+    <Event id="10240" name="炎龙雪山BOSS" >
+        <Death droptableid="10241" />
+    </Event>
+    <Event id="10241" name="炎龙雪山精英BOSS" >
+        <Death droptableid="10242" />
+    </Event>
+    <Event id="10242" name="炎龙雪山超级BOSS" >
+        <Death droptableid="10243" />
+    </Event>
+    <Event id="10243" name="炎龙雪山终极BOSS" >
+        <Death droptableid="10244" />
+    </Event>
+    <Event id="10244" name="炎龙雪山无敌BOSS" >
+        <Death droptableid="10245" />
+    </Event>
+    <Event id="10245" name="炎龙雪山不朽BOSS" >
+        <Death droptableid="10246" />
+    </Event>
+    <Event id="10250" name="炎龙草原BOSS" >
+        <Death droptableid="10251" />
+    </Event>
+    <Event id="10251" name="炎龙草原精英BOSS" >
+        <Death droptableid="10252" />
+    </Event>
+    <Event id="10252" name="炎龙草原超级BOSS" >
+        <Death droptableid="10253" />
+    </Event>
+    <Event id="10253" name="炎龙草原终极BOSS" >
+        <Death droptableid="10254" />
+    </Event>
+    <Event id="10254" name="炎龙草原无敌BOSS" >
+        <Death droptableid="10255" />
+    </Event>
+    <Event id="10255" name="炎龙草原不朽BOSS" >
+        <Death droptableid="10256" />
+    </Event>
+    <Event id="10260" name="炎龙禁地BOSS" >
+        <Death droptableid="10261" />
+    </Event>
+    <Event id="10261" name="炎龙禁地精英BOSS" >
+        <Death droptableid="10262" />
+    </Event>
+    <Event id="10262" name="炎龙禁地超级BOSS" >
+        <Death droptableid="10263" />
+    </Event>
+    <Event id="10263" name="炎龙禁地终极BOSS" >
+        <Death droptableid="10264" />
+    </Event>
+    <Event id="10264" name="炎龙禁地无敌BOSS" >
+        <Death droptableid="10265" />
+    </Event>
+    <Event id="10265" name="炎龙禁地不朽BOSS" >
+        <Death droptableid="10266" />
+    </Event>
+    <Event id="10270" name="炎龙天宫BOSS" >
+        <Death droptableid="10271" />
+    </Event>
+    <Event id="10271" name="炎龙天宫精英BOSS" >
+        <Death droptableid="10272" />
+    </Event>
+    <Event id="10272" name="炎龙天宫超级BOSS" >
+        <Death droptableid="10273" />
+    </Event>
+    <Event id="10273" name="炎龙天宫终极BOSS" >
+        <Death droptableid="10274" />
+    </Event>
+    <Event id="10274" name="炎龙天宫无敌BOSS" >
+        <Death droptableid="10275" />
+    </Event>
+    <Event id="10275" name="炎龙天宫不朽BOSS" >
+        <Death droptableid="10276" />
+    </Event>
+    <Event id="10280" name="炎龙幻境BOSS" >
+        <Death droptableid="10281" />
+    </Event>
+    <Event id="10281" name="炎龙幻境精英BOSS" >
+        <Death droptableid="10282" />
+    </Event>
+    <Event id="10282" name="炎龙幻境超级BOSS" >
+        <Death droptableid="10283" />
+    </Event>
+    <Event id="10283" name="炎龙幻境终极BOSS" >
+        <Death droptableid="10284" />
+    </Event>
+    <Event id="10284" name="炎龙幻境无敌BOSS" >
+        <Death droptableid="10285" />
+    </Event>
+    <Event id="10285" name="炎龙幻境不朽BOSS" >
+        <Death droptableid="10286" />
+    </Event>
+    <Event id="10290" name="炎龙神殿BOSS" >
+        <Death droptableid="10291" />
+    </Event>
+    <Event id="10291" name="炎龙神殿精英BOSS" >
+        <Death droptableid="10292" />
+    </Event>
+    <Event id="10292" name="炎龙神殿超级BOSS" >
+        <Death droptableid="10293" />
+    </Event>
+    <Event id="10293" name="炎龙神殿终极BOSS" >
+        <Death droptableid="10294" />
+    </Event>
+    <Event id="10294" name="炎龙神殿无敌BOSS" >
+        <Death droptableid="10295" />
+    </Event>
+    <Event id="10295" name="炎龙神殿不朽BOSS" >
+        <Death droptableid="10296" />
+    </Event>
+    <Event id="10300" name="火龙峡谷BOSS" >
+        <Death droptableid="10301" />
+    </Event>
+    <Event id="10301" name="火龙峡谷精英BOSS" >
+        <Death droptableid="10302" />
+    </Event>
+    <Event id="10302" name="火龙峡谷超级BOSS" >
+        <Death droptableid="10303" />
+    </Event>
+    <Event id="10303" name="火龙峡谷终极BOSS" >
+        <Death droptableid="10304" />
+    </Event>
+    <Event id="10304" name="火龙峡谷无敌BOSS" >
+        <Death droptableid="10305" />
+    </Event>
+    <Event id="10305" name="火龙峡谷不朽BOSS" >
+        <Death droptableid="10306" />
+    </Event>
+    <Event id="10310" name="火龙海岸BOSS" >
+        <Death droptableid="10311" />
+    </Event>
+    <Event id="10311" name="火龙海岸精英BOSS" >
+        <Death droptableid="10312" />
+    </Event>
+    <Event id="10312" name="火龙海岸超级BOSS" >
+        <Death droptableid="10313" />
+    </Event>
+    <Event id="10313" name="火龙海岸终极BOSS" >
+        <Death droptableid="10314" />
+    </Event>
+    <Event id="10314" name="火龙海岸无敌BOSS" >
+        <Death droptableid="10315" />
+    </Event>
+    <Event id="10315" name="火龙海岸不朽BOSS" >
+        <Death droptableid="10316" />
+    </Event>
+    <Event id="10320" name="火龙古林BOSS" >
+        <Death droptableid="10321" />
+    </Event>
+    <Event id="10321" name="火龙古林精英BOSS" >
+        <Death droptableid="10322" />
+    </Event>
+    <Event id="10322" name="火龙古林超级BOSS" >
+        <Death droptableid="10323" />
+    </Event>
+    <Event id="10323" name="火龙古林终极BOSS" >
+        <Death droptableid="10324" />
+    </Event>
+    <Event id="10324" name="火龙古林无敌BOSS" >
+        <Death droptableid="10325" />
+    </Event>
+    <Event id="10325" name="火龙古林不朽BOSS" >
+        <Death droptableid="10326" />
+    </Event>
+    <Event id="10330" name="火龙沙漠BOSS" >
+        <Death droptableid="10331" />
+    </Event>
+    <Event id="10331" name="火龙沙漠精英BOSS" >
+        <Death droptableid="10332" />
+    </Event>
+    <Event id="10332" name="火龙沙漠超级BOSS" >
+        <Death droptableid="10333" />
+    </Event>
+    <Event id="10333" name="火龙沙漠终极BOSS" >
+        <Death droptableid="10334" />
+    </Event>
+    <Event id="10334" name="火龙沙漠无敌BOSS" >
+        <Death droptableid="10335" />
+    </Event>
+    <Event id="10335" name="火龙沙漠不朽BOSS" >
+        <Death droptableid="10336" />
+    </Event>
+    <Event id="10340" name="火龙雪山BOSS" >
+        <Death droptableid="10341" />
+    </Event>
+    <Event id="10341" name="火龙雪山精英BOSS" >
+        <Death droptableid="10342" />
+    </Event>
+    <Event id="10342" name="火龙雪山超级BOSS" >
+        <Death droptableid="10343" />
+    </Event>
+    <Event id="10343" name="火龙雪山终极BOSS" >
+        <Death droptableid="10344" />
+    </Event>
+    <Event id="10344" name="火龙雪山无敌BOSS" >
+        <Death droptableid="10345" />
+    </Event>
+    <Event id="10345" name="火龙雪山不朽BOSS" >
+        <Death droptableid="10346" />
+    </Event>
+    <Event id="10350" name="火龙草原BOSS" >
+        <Death droptableid="10351" />
+    </Event>
+    <Event id="10351" name="火龙草原精英BOSS" >
+        <Death droptableid="10352" />
+    </Event>
+    <Event id="10352" name="火龙草原超级BOSS" >
+        <Death droptableid="10353" />
+    </Event>
+    <Event id="10353" name="火龙草原终极BOSS" >
+        <Death droptableid="10354" />
+    </Event>
+    <Event id="10354" name="火龙草原无敌BOSS" >
+        <Death droptableid="10355" />
+    </Event>
+    <Event id="10355" name="火龙草原不朽BOSS" >
+        <Death droptableid="10356" />
+    </Event>
+    <Event id="10360" name="火龙禁地BOSS" >
+        <Death droptableid="10361" />
+    </Event>
+    <Event id="10361" name="火龙禁地精英BOSS" >
+        <Death droptableid="10362" />
+    </Event>
+    <Event id="10362" name="火龙禁地超级BOSS" >
+        <Death droptableid="10363" />
+    </Event>
+    <Event id="10363" name="火龙禁地终极BOSS" >
+        <Death droptableid="10364" />
+    </Event>
+    <Event id="10364" name="火龙禁地无敌BOSS" >
+        <Death droptableid="10365" />
+    </Event>
+    <Event id="10365" name="火龙禁地不朽BOSS" >
+        <Death droptableid="10366" />
+    </Event>
+    <Event id="10370" name="火龙天宫BOSS" >
+        <Death droptableid="10371" />
+    </Event>
+    <Event id="10371" name="火龙天宫精英BOSS" >
+        <Death droptableid="10372" />
+    </Event>
+    <Event id="10372" name="火龙天宫超级BOSS" >
+        <Death droptableid="10373" />
+    </Event>
+    <Event id="10373" name="火龙天宫终极BOSS" >
+        <Death droptableid="10374" />
+    </Event>
+    <Event id="10374" name="火龙天宫无敌BOSS" >
+        <Death droptableid="10375" />
+    </Event>
+    <Event id="10375" name="火龙天宫不朽BOSS" >
+        <Death droptableid="10376" />
+    </Event>
+    <Event id="10380" name="火龙幻境BOSS" >
+        <Death droptableid="10381" />
+    </Event>
+    <Event id="10381" name="火龙幻境精英BOSS" >
+        <Death droptableid="10382" />
+    </Event>
+    <Event id="10382" name="火龙幻境超级BOSS" >
+        <Death droptableid="10383" />
+    </Event>
+    <Event id="10383" name="火龙幻境终极BOSS" >
+        <Death droptableid="10384" />
+    </Event>
+    <Event id="10384" name="火龙幻境无敌BOSS" >
+        <Death droptableid="10385" />
+    </Event>
+    <Event id="10385" name="火龙幻境不朽BOSS" >
+        <Death droptableid="10386" />
+    </Event>
+    <Event id="10390" name="火龙神殿BOSS" >
+        <Death droptableid="10391" />
+    </Event>
+    <Event id="10391" name="火龙神殿精英BOSS" >
+        <Death droptableid="10392" />
+    </Event>
+    <Event id="10392" name="火龙神殿超级BOSS" >
+        <Death droptableid="10393" />
+    </Event>
+    <Event id="10393" name="火龙神殿终极BOSS" >
+        <Death droptableid="10394" />
+    </Event>
+    <Event id="10394" name="火龙神殿无敌BOSS" >
+        <Death droptableid="10395" />
+    </Event>
+    <Event id="10395" name="火龙神殿不朽BOSS" >
+        <Death droptableid="10396" />
+    </Event>
+    <Event id="10400" name="天龙峡谷BOSS" >
+        <Death droptableid="10401" />
+    </Event>
+    <Event id="10401" name="天龙峡谷精英BOSS" >
+        <Death droptableid="10402" />
+    </Event>
+    <Event id="10402" name="天龙峡谷超级BOSS" >
+        <Death droptableid="10403" />
+    </Event>
+    <Event id="10403" name="天龙峡谷终极BOSS" >
+        <Death droptableid="10404" />
+    </Event>
+    <Event id="10404" name="天龙峡谷无敌BOSS" >
+        <Death droptableid="10405" />
+    </Event>
+    <Event id="10405" name="天龙峡谷不朽BOSS" >
+        <Death droptableid="10406" />
+    </Event>
+    <Event id="10410" name="天龙海岸BOSS" >
+        <Death droptableid="10411" />
+    </Event>
+    <Event id="10411" name="天龙海岸精英BOSS" >
+        <Death droptableid="10412" />
+    </Event>
+    <Event id="10412" name="天龙海岸超级BOSS" >
+        <Death droptableid="10413" />
+    </Event>
+    <Event id="10413" name="天龙海岸终极BOSS" >
+        <Death droptableid="10414" />
+    </Event>
+    <Event id="10414" name="天龙海岸无敌BOSS" >
+        <Death droptableid="10415" />
+    </Event>
+    <Event id="10415" name="天龙海岸不朽BOSS" >
+        <Death droptableid="10416" />
+    </Event>
+    <Event id="10420" name="天龙古林BOSS" >
+        <Death droptableid="10421" />
+    </Event>
+    <Event id="10421" name="天龙古林精英BOSS" >
+        <Death droptableid="10422" />
+    </Event>
+    <Event id="10422" name="天龙古林超级BOSS" >
+        <Death droptableid="10423" />
+    </Event>
+    <Event id="10423" name="天龙古林终极BOSS" >
+        <Death droptableid="10424" />
+    </Event>
+    <Event id="10424" name="天龙古林无敌BOSS" >
+        <Death droptableid="10425" />
+    </Event>
+    <Event id="10425" name="天龙古林不朽BOSS" >
+        <Death droptableid="10426" />
+    </Event>
+    <Event id="10430" name="天龙沙漠BOSS" >
+        <Death droptableid="10431" />
+    </Event>
+    <Event id="10431" name="天龙沙漠精英BOSS" >
+        <Death droptableid="10432" />
+    </Event>
+    <Event id="10432" name="天龙沙漠超级BOSS" >
+        <Death droptableid="10433" />
+    </Event>
+    <Event id="10433" name="天龙沙漠终极BOSS" >
+        <Death droptableid="10434" />
+    </Event>
+    <Event id="10434" name="天龙沙漠无敌BOSS" >
+        <Death droptableid="10435" />
+    </Event>
+    <Event id="10435" name="天龙沙漠不朽BOSS" >
+        <Death droptableid="10436" />
+    </Event>
+    <Event id="10440" name="天龙雪山BOSS" >
+        <Death droptableid="10441" />
+    </Event>
+    <Event id="10441" name="天龙雪山精英BOSS" >
+        <Death droptableid="10442" />
+    </Event>
+    <Event id="10442" name="天龙雪山超级BOSS" >
+        <Death droptableid="10443" />
+    </Event>
+    <Event id="10443" name="天龙雪山终极BOSS" >
+        <Death droptableid="10444" />
+    </Event>
+    <Event id="10444" name="天龙雪山无敌BOSS" >
+        <Death droptableid="10445" />
+    </Event>
+    <Event id="10445" name="天龙雪山不朽BOSS" >
+        <Death droptableid="10446" />
+    </Event>
+    <Event id="10450" name="天龙草原BOSS" >
+        <Death droptableid="10451" />
+    </Event>
+    <Event id="10451" name="天龙草原精英BOSS" >
+        <Death droptableid="10452" />
+    </Event>
+    <Event id="10452" name="天龙草原超级BOSS" >
+        <Death droptableid="10453" />
+    </Event>
+    <Event id="10453" name="天龙草原终极BOSS" >
+        <Death droptableid="10454" />
+    </Event>
+    <Event id="10454" name="天龙草原无敌BOSS" >
+        <Death droptableid="10455" />
+    </Event>
+    <Event id="10455" name="天龙草原不朽BOSS" >
+        <Death droptableid="10456" />
+    </Event>
+    <Event id="10460" name="天龙禁地BOSS" >
+        <Death droptableid="10461" />
+    </Event>
+    <Event id="10461" name="天龙禁地精英BOSS" >
+        <Death droptableid="10462" />
+    </Event>
+    <Event id="10462" name="天龙禁地超级BOSS" >
+        <Death droptableid="10463" />
+    </Event>
+    <Event id="10463" name="天龙禁地终极BOSS" >
+        <Death droptableid="10464" />
+    </Event>
+    <Event id="10464" name="天龙禁地无敌BOSS" >
+        <Death droptableid="10465" />
+    </Event>
+    <Event id="10465" name="天龙禁地不朽BOSS" >
+        <Death droptableid="10466" />
+    </Event>
+    <Event id="10470" name="天龙天宫BOSS" >
+        <Death droptableid="10471" />
+    </Event>
+    <Event id="10471" name="天龙天宫精英BOSS" >
+        <Death droptableid="10472" />
+    </Event>
+    <Event id="10472" name="天龙天宫超级BOSS" >
+        <Death droptableid="10473" />
+    </Event>
+    <Event id="10473" name="天龙天宫终极BOSS" >
+        <Death droptableid="10474" />
+    </Event>
+    <Event id="10474" name="天龙天宫无敌BOSS" >
+        <Death droptableid="10475" />
+    </Event>
+    <Event id="10475" name="天龙天宫不朽BOSS" >
+        <Death droptableid="10476" />
+    </Event>
+    <Event id="10480" name="天龙幻境BOSS" >
+        <Death droptableid="10481" />
+    </Event>
+    <Event id="10481" name="天龙幻境精英BOSS" >
+        <Death droptableid="10482" />
+    </Event>
+    <Event id="10482" name="天龙幻境超级BOSS" >
+        <Death droptableid="10483" />
+    </Event>
+    <Event id="10483" name="天龙幻境终极BOSS" >
+        <Death droptableid="10484" />
+    </Event>
+    <Event id="10484" name="天龙幻境无敌BOSS" >
+        <Death droptableid="10485" />
+    </Event>
+    <Event id="10485" name="天龙幻境不朽BOSS" >
+        <Death droptableid="10486" />
+    </Event>
+    <Event id="10490" name="天龙神殿BOSS" >
+        <Death droptableid="10491" />
+    </Event>
+    <Event id="10491" name="天龙神殿精英BOSS" >
+        <Death droptableid="10492" />
+    </Event>
+    <Event id="10492" name="天龙神殿超级BOSS" >
+        <Death droptableid="10493" />
+    </Event>
+    <Event id="10493" name="天龙神殿终极BOSS" >
+        <Death droptableid="10494" />
+    </Event>
+    <Event id="10494" name="天龙神殿无敌BOSS" >
+        <Death droptableid="10495" />
+    </Event>
+    <Event id="10495" name="天龙神殿不朽BOSS" >
+        <Death droptableid="10496" />
+    </Event>
+    <Event id="10500" name="圣龙峡谷BOSS" >
+        <Death droptableid="10501" />
+    </Event>
+    <Event id="10501" name="圣龙峡谷精英BOSS" >
+        <Death droptableid="10502" />
+    </Event>
+    <Event id="10502" name="圣龙峡谷超级BOSS" >
+        <Death droptableid="10503" />
+    </Event>
+    <Event id="10503" name="圣龙峡谷终极BOSS" >
+        <Death droptableid="10504" />
+    </Event>
+    <Event id="10504" name="圣龙峡谷无敌BOSS" >
+        <Death droptableid="10505" />
+    </Event>
+    <Event id="10505" name="圣龙峡谷不朽BOSS" >
+        <Death droptableid="10506" />
+    </Event>
+    <Event id="10510" name="圣龙海岸BOSS" >
+        <Death droptableid="10511" />
+    </Event>
+    <Event id="10511" name="圣龙海岸精英BOSS" >
+        <Death droptableid="10512" />
+    </Event>
+    <Event id="10512" name="圣龙海岸超级BOSS" >
+        <Death droptableid="10513" />
+    </Event>
+    <Event id="10513" name="圣龙海岸终极BOSS" >
+        <Death droptableid="10514" />
+    </Event>
+    <Event id="10514" name="圣龙海岸无敌BOSS" >
+        <Death droptableid="10515" />
+    </Event>
+    <Event id="10515" name="圣龙海岸不朽BOSS" >
+        <Death droptableid="10516" />
+    </Event>
+    <Event id="10520" name="圣龙古林BOSS" >
+        <Death droptableid="10521" />
+    </Event>
+    <Event id="10521" name="圣龙古林精英BOSS" >
+        <Death droptableid="10522" />
+    </Event>
+    <Event id="10522" name="圣龙古林超级BOSS" >
+        <Death droptableid="10523" />
+    </Event>
+    <Event id="10523" name="圣龙古林终极BOSS" >
+        <Death droptableid="10524" />
+    </Event>
+    <Event id="10524" name="圣龙古林无敌BOSS" >
+        <Death droptableid="10525" />
+    </Event>
+    <Event id="10525" name="圣龙古林不朽BOSS" >
+        <Death droptableid="10526" />
+    </Event>
+    <Event id="10530" name="圣龙沙漠BOSS" >
+        <Death droptableid="10531" />
+    </Event>
+    <Event id="10531" name="圣龙沙漠精英BOSS" >
+        <Death droptableid="10532" />
+    </Event>
+    <Event id="10532" name="圣龙沙漠超级BOSS" >
+        <Death droptableid="10533" />
+    </Event>
+    <Event id="10533" name="圣龙沙漠终极BOSS" >
+        <Death droptableid="10534" />
+    </Event>
+    <Event id="10534" name="圣龙沙漠无敌BOSS" >
+        <Death droptableid="10535" />
+    </Event>
+    <Event id="10535" name="圣龙沙漠不朽BOSS" >
+        <Death droptableid="10536" />
+    </Event>
+    <Event id="10540" name="圣龙雪山BOSS" >
+        <Death droptableid="10541" />
+    </Event>
+    <Event id="10541" name="圣龙雪山精英BOSS" >
+        <Death droptableid="10542" />
+    </Event>
+    <Event id="10542" name="圣龙雪山超级BOSS" >
+        <Death droptableid="10543" />
+    </Event>
+    <Event id="10543" name="圣龙雪山终极BOSS" >
+        <Death droptableid="10544" />
+    </Event>
+    <Event id="10544" name="圣龙雪山无敌BOSS" >
+        <Death droptableid="10545" />
+    </Event>
+    <Event id="10545" name="圣龙雪山不朽BOSS" >
+        <Death droptableid="10546" />
+    </Event>
+    <Event id="10550" name="圣龙草原BOSS" >
+        <Death droptableid="10551" />
+    </Event>
+    <Event id="10551" name="圣龙草原精英BOSS" >
+        <Death droptableid="10552" />
+    </Event>
+    <Event id="10552" name="圣龙草原超级BOSS" >
+        <Death droptableid="10553" />
+    </Event>
+    <Event id="10553" name="圣龙草原终极BOSS" >
+        <Death droptableid="10554" />
+    </Event>
+    <Event id="10554" name="圣龙草原无敌BOSS" >
+        <Death droptableid="10555" />
+    </Event>
+    <Event id="10555" name="圣龙草原不朽BOSS" >
+        <Death droptableid="10556" />
+    </Event>
+    <Event id="10560" name="圣龙禁地BOSS" >
+        <Death droptableid="10561" />
+    </Event>
+    <Event id="10561" name="圣龙禁地精英BOSS" >
+        <Death droptableid="10562" />
+    </Event>
+    <Event id="10562" name="圣龙禁地超级BOSS" >
+        <Death droptableid="10563" />
+    </Event>
+    <Event id="10563" name="圣龙禁地终极BOSS" >
+        <Death droptableid="10564" />
+    </Event>
+    <Event id="10564" name="圣龙禁地无敌BOSS" >
+        <Death droptableid="10565" />
+    </Event>
+    <Event id="10565" name="圣龙禁地不朽BOSS" >
+        <Death droptableid="10566" />
+    </Event>
+    <Event id="10570" name="圣龙天宫BOSS" >
+        <Death droptableid="10571" />
+    </Event>
+    <Event id="10571" name="圣龙天宫精英BOSS" >
+        <Death droptableid="10572" />
+    </Event>
+    <Event id="10572" name="圣龙天宫超级BOSS" >
+        <Death droptableid="10573" />
+    </Event>
+    <Event id="10573" name="圣龙天宫终极BOSS" >
+        <Death droptableid="10574" />
+    </Event>
+    <Event id="10574" name="圣龙天宫无敌BOSS" >
+        <Death droptableid="10575" />
+    </Event>
+    <Event id="10575" name="圣龙天宫不朽BOSS" >
+        <Death droptableid="10576" />
+    </Event>
+    <Event id="10580" name="圣龙幻境BOSS" >
+        <Death droptableid="10581" />
+    </Event>
+    <Event id="10581" name="圣龙幻境精英BOSS" >
+        <Death droptableid="10582" />
+    </Event>
+    <Event id="10582" name="圣龙幻境超级BOSS" >
+        <Death droptableid="10583" />
+    </Event>
+    <Event id="10583" name="圣龙幻境终极BOSS" >
+        <Death droptableid="10584" />
+    </Event>
+    <Event id="10584" name="圣龙幻境无敌BOSS" >
+        <Death droptableid="10585" />
+    </Event>
+    <Event id="10585" name="圣龙幻境不朽BOSS" >
+        <Death droptableid="10586" />
+    </Event>
+    <Event id="10590" name="圣龙神殿BOSS" >
+        <Death droptableid="10591" />
+    </Event>
+    <Event id="10591" name="圣龙神殿精英BOSS" >
+        <Death droptableid="10592" />
+    </Event>
+    <Event id="10592" name="圣龙神殿超级BOSS" >
+        <Death droptableid="10593" />
+    </Event>
+    <Event id="10593" name="圣龙神殿终极BOSS" >
+        <Death droptableid="10594" />
+    </Event>
+    <Event id="10594" name="圣龙神殿无敌BOSS" >
+        <Death droptableid="10595" />
+    </Event>
+    <Event id="10595" name="圣龙神殿不朽BOSS" >
+        <Death droptableid="10596" />
+    </Event>
+    <Event id="10600" name="神龙峡谷BOSS" >
+        <Death droptableid="10601" />
+    </Event>
+    <Event id="10601" name="神龙峡谷精英BOSS" >
+        <Death droptableid="10602" />
+    </Event>
+    <Event id="10602" name="神龙峡谷超级BOSS" >
+        <Death droptableid="10603" />
+    </Event>
+    <Event id="10603" name="神龙峡谷终极BOSS" >
+        <Death droptableid="10604" />
+    </Event>
+    <Event id="10604" name="神龙峡谷无敌BOSS" >
+        <Death droptableid="10605" />
+    </Event>
+    <Event id="10605" name="神龙峡谷不朽BOSS" >
+        <Death droptableid="10606" />
+    </Event>
+    <Event id="10610" name="神龙海岸BOSS" >
+        <Death droptableid="10611" />
+    </Event>
+    <Event id="10611" name="神龙海岸精英BOSS" >
+        <Death droptableid="10612" />
+    </Event>
+    <Event id="10612" name="神龙海岸超级BOSS" >
+        <Death droptableid="10613" />
+    </Event>
+    <Event id="10613" name="神龙海岸终极BOSS" >
+        <Death droptableid="10614" />
+    </Event>
+    <Event id="10614" name="神龙海岸无敌BOSS" >
+        <Death droptableid="10615" />
+    </Event>
+    <Event id="10615" name="神龙海岸不朽BOSS" >
+        <Death droptableid="10616" />
+    </Event>
+    <Event id="10620" name="神龙古林BOSS" >
+        <Death droptableid="10621" />
+    </Event>
+    <Event id="10621" name="神龙古林精英BOSS" >
+        <Death droptableid="10622" />
+    </Event>
+    <Event id="10622" name="神龙古林超级BOSS" >
+        <Death droptableid="10623" />
+    </Event>
+    <Event id="10623" name="神龙古林终极BOSS" >
+        <Death droptableid="10624" />
+    </Event>
+    <Event id="10624" name="神龙古林无敌BOSS" >
+        <Death droptableid="10625" />
+    </Event>
+    <Event id="10625" name="神龙古林不朽BOSS" >
+        <Death droptableid="10626" />
+    </Event>
+    <Event id="10630" name="神龙沙漠BOSS" >
+        <Death droptableid="10631" />
+    </Event>
+    <Event id="10631" name="神龙沙漠精英BOSS" >
+        <Death droptableid="10632" />
+    </Event>
+    <Event id="10632" name="神龙沙漠超级BOSS" >
+        <Death droptableid="10633" />
+    </Event>
+    <Event id="10633" name="神龙沙漠终极BOSS" >
+        <Death droptableid="10634" />
+    </Event>
+    <Event id="10634" name="神龙沙漠无敌BOSS" >
+        <Death droptableid="10635" />
+    </Event>
+    <Event id="10635" name="神龙沙漠不朽BOSS" >
+        <Death droptableid="10636" />
+    </Event>
+    <Event id="10640" name="神龙雪山BOSS" >
+        <Death droptableid="10641" />
+    </Event>
+    <Event id="10641" name="神龙雪山精英BOSS" >
+        <Death droptableid="10642" />
+    </Event>
+    <Event id="10642" name="神龙雪山超级BOSS" >
+        <Death droptableid="10643" />
+    </Event>
+    <Event id="10643" name="神龙雪山终极BOSS" >
+        <Death droptableid="10644" />
+    </Event>
+    <Event id="10644" name="神龙雪山无敌BOSS" >
+        <Death droptableid="10645" />
+    </Event>
+    <Event id="10645" name="神龙雪山不朽BOSS" >
+        <Death droptableid="10646" />
+    </Event>
+    <Event id="10650" name="神龙草原BOSS" >
+        <Death droptableid="10651" />
+    </Event>
+    <Event id="10651" name="神龙草原精英BOSS" >
+        <Death droptableid="10652" />
+    </Event>
+    <Event id="10652" name="神龙草原超级BOSS" >
+        <Death droptableid="10653" />
+    </Event>
+    <Event id="10653" name="神龙草原终极BOSS" >
+        <Death droptableid="10654" />
+    </Event>
+    <Event id="10654" name="神龙草原无敌BOSS" >
+        <Death droptableid="10655" />
+    </Event>
+    <Event id="10655" name="神龙草原不朽BOSS" >
+        <Death droptableid="10656" />
+    </Event>
+    <Event id="10660" name="神龙禁地BOSS" >
+        <Death droptableid="10661" />
+    </Event>
+    <Event id="10661" name="神龙禁地精英BOSS" >
+        <Death droptableid="10662" />
+    </Event>
+    <Event id="10662" name="神龙禁地超级BOSS" >
+        <Death droptableid="10663" />
+    </Event>
+    <Event id="10663" name="神龙禁地终极BOSS" >
+        <Death droptableid="10664" />
+    </Event>
+    <Event id="10664" name="神龙禁地无敌BOSS" >
+        <Death droptableid="10665" />
+    </Event>
+    <Event id="10665" name="神龙禁地不朽BOSS" >
+        <Death droptableid="10666" />
+    </Event>
+    <Event id="10670" name="神龙天宫BOSS" >
+        <Death droptableid="10671" />
+    </Event>
+    <Event id="10671" name="神龙天宫精英BOSS" >
+        <Death droptableid="10672" />
+    </Event>
+    <Event id="10672" name="神龙天宫超级BOSS" >
+        <Death droptableid="10673" />
+    </Event>
+    <Event id="10673" name="神龙天宫终极BOSS" >
+        <Death droptableid="10674" />
+    </Event>
+    <Event id="10674" name="神龙天宫无敌BOSS" >
+        <Death droptableid="10675" />
+    </Event>
+    <Event id="10675" name="神龙天宫不朽BOSS" >
+        <Death droptableid="10676" />
+    </Event>
+    <Event id="10680" name="神龙幻境BOSS" >
+        <Death droptableid="10681" />
+    </Event>
+    <Event id="10681" name="神龙幻境精英BOSS" >
+        <Death droptableid="10682" />
+    </Event>
+    <Event id="10682" name="神龙幻境超级BOSS" >
+        <Death droptableid="10683" />
+    </Event>
+    <Event id="10683" name="神龙幻境终极BOSS" >
+        <Death droptableid="10684" />
+    </Event>
+    <Event id="10684" name="神龙幻境无敌BOSS" >
+        <Death droptableid="10685" />
+    </Event>
+    <Event id="10685" name="神龙幻境不朽BOSS" >
+        <Death droptableid="10686" />
+    </Event>
+    <Event id="10690" name="神龙神殿BOSS" >
+        <Death droptableid="10691" />
+    </Event>
+    <Event id="10691" name="神龙神殿精英BOSS" >
+        <Death droptableid="10692" />
+    </Event>
+    <Event id="10692" name="神龙神殿超级BOSS" >
+        <Death droptableid="10693" />
+    </Event>
+    <Event id="10693" name="神龙神殿终极BOSS" >
+        <Death droptableid="10694" />
+    </Event>
+    <Event id="10694" name="神龙神殿无敌BOSS" >
+        <Death droptableid="10695" />
+    </Event>
+    <Event id="10695" name="神龙神殿不朽BOSS" >
+        <Death droptableid="10696" />
+    </Event>
+</Root>

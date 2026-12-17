@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="其他文件">
+      <UniqueIdentifier>{e299107f-6946-49d5-bec0-4522d9d91421}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="功能模块\异常">
+      <UniqueIdentifier>{671d84ad-8713-4e04-a315-927cf14dd479}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\执行器">
+      <UniqueIdentifier>{14478605-5eda-4ef0-8f1f-e28daa179d10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\基础定义">
+      <UniqueIdentifier>{afc819e6-252a-44e9-b76a-3a7a5ba2dfe6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块">
+      <UniqueIdentifier>{386366d0-32cf-4ab5-af5f-75be5cd9757e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\编译模块">
+      <UniqueIdentifier>{713d8c4c-27ae-4365-8d57-5d7886786164}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法分析器">
+      <UniqueIdentifier>{915cbcc8-7175-4bd0-a1d0-72dd2c99f6b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\词法分析器">
+      <UniqueIdentifier>{9da55008-1a7e-4a70-9e75-f94955140d70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法树">
+      <UniqueIdentifier>{753b6850-c212-4ef7-8948-9df73f3b1ed5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\临时缓存">
+      <UniqueIdentifier>{6cae67c3-595e-4c90-8efa-3526b43de6d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\编译模块\内置变量">
+      <UniqueIdentifier>{f66eaab6-0a90-499b-92c1-f99ebf39aa60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="功能模块\语法模块\语法定义">
+      <UniqueIdentifier>{bb7926f9-abc8-4029-b0ff-b35652a16ec1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>其他文件</Filter>
+    </ClInclude>
+    <ClInclude Include="include\ScriptEngine.h">
+      <Filter>功能模块</Filter>
+    </ClInclude>
+    <ClInclude Include="include\SyntaxTree.h">
+      <Filter>功能模块\语法模块\语法树</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Lexer.h">
+      <Filter>功能模块\语法模块\词法分析器</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Parser.h">
+      <Filter>功能模块\语法模块\语法分析器</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Exception.h">
+      <Filter>功能模块\异常</Filter>
+    </ClInclude>
+    <ClInclude Include="include\ByteCodes.h">
+      <Filter>功能模块\执行器</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Defines.h">
+      <Filter>功能模块\基础定义</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Compiler.h">
+      <Filter>功能模块\编译模块</Filter>
+    </ClInclude>
+    <ClInclude Include="include\TemploryBuffer.h">
+      <Filter>功能模块\临时缓存</Filter>
+    </ClInclude>
+    <ClInclude Include="include\SyntaxDefines.h">
+      <Filter>功能模块\语法模块\语法定义</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Executor.h">
+      <Filter>功能模块\执行器</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>其他文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ScriptEngine.cpp">
+      <Filter>功能模块</Filter>
+    </ClCompile>
+    <ClCompile Include="Lexer.cpp">
+      <Filter>功能模块\语法模块\词法分析器</Filter>
+    </ClCompile>
+    <ClCompile Include="Exception.cpp">
+      <Filter>功能模块\异常</Filter>
+    </ClCompile>
+    <ClCompile Include="TemploryBuffer.cpp">
+      <Filter>功能模块\临时缓存</Filter>
+    </ClCompile>
+    <ClCompile Include="SyntaxTree.cpp">
+      <Filter>功能模块\语法模块\语法树</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
